@@ -1,0 +1,12 @@
+@custom-variant max-6xl (@media (width < calc(164.5rem - 0.1px))); /* 2632px */
+@custom-variant max-5xl (@media (width < calc(150rem - 0.1px))); /* 2400px */
+@custom-variant max-4xl (@media (width < calc(135rem - 0.1px))); /* 2160px */
+@custom-variant max-3xl (@media (width < calc(120rem - 0.1px))); /* 1920px */
+@custom-variant max-2xl (@media (width < calc(105rem + 0.1px))); /* 1680px */
+@custom-variant max-xl (@media (width < calc(90rem - 0.1px))); /* 1440px */
+@custom-variant max-lg (@media (width < calc(80rem - 0.1px))); /* 1280px */
+@custom-variant max-2md (@media (width < calc(72rem - 0.1px))); /* 1152px */
+@custom-variant max-md (@media (width < calc(64rem - 0.1px))); /* 1024px */
+@custom-variant max-sm (@media (width < calc(50rem - 0.1px))); /* 800px */
+@custom-variant max-xs (@media (width < calc(30rem - 0.1px))); /* 480px */
+@custom-variant max-2xs (@media (width < calc(23.375rem - 0.1px))); /* 374px */

@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@import './theme/index.css';
+
+@source inline("text-[10px], gap-0.5");
+
+@theme inline {
+  --breakpoint-*: initial;
+}
+
+@layer utilities {
+  .w-sidebar {
+    width: var(--sidebar);
+  }
+}
+
+@layer base {
+  .tailwind {
+    @apply bg-background text-foreground;
+  }
+  .tailwind > * {
+    @apply border-border font-main tracking-[-0.005rem] transition-[fill] duration-300 outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background;
+    box-sizing: border-box;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: bold;
+  }
+}
+
+.sb-show-main.sb-main-padded {
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('../assets/Geist[wght].ttf') format('truetype');
+  font-weight: 100 880;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-weight: 100 880;
+  font-family: 'Geist';
+  src: url('../assets/Geist-Italic[wght].ttf') format('truetype');
+  font-style: italic;
+  font-display: swap;
+}

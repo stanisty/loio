@@ -73,7 +73,7 @@ body.dark.tailwind {
   min-height: 100vh;
   background: var(--loio-portal-bg);
   color: var(--loio-portal-fg);
-  font-family: 'Geist', sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 
 .loio-portal {
@@ -173,7 +173,13 @@ body.dark.tailwind {
   gap: 12px;
 }
 
+.loio-intro-card [data-slot],
+.loio-intro-card [data-slot] * {
+  font-family: 'Geist', sans-serif;
+}
+
 .loio-type-specimen span {
+  font-family: 'Geist', sans-serif;
   font-size: 84px;
   line-height: 0.9;
   font-weight: 500;
@@ -274,7 +280,10 @@ body.dark.tailwind {
 }
 
 .sbdocs-wrapper,
-.sbdocs-content,
+.sbdocs-content {
+  font-family: 'Inter', sans-serif !important;
+}
+
 .docs-story {
   font-family: 'Geist', sans-serif !important;
 }
@@ -289,6 +298,22 @@ body.dark.tailwind {
   .loio-principle-grid {
     grid-template-columns: 1fr;
   }
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/Inter[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/Inter-Italic[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
 }
 
 @font-face {

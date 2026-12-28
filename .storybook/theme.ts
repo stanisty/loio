@@ -1,6 +1,6 @@
 import { create } from 'storybook/theming';
 
-const fontBase = '"Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+const fontBase = '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
 const fontCode = 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace';
 
 export const lightTheme = create({

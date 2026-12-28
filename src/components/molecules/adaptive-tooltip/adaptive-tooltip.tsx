@@ -48,7 +48,7 @@ export const AdaptiveTooltip = ({
         <PopoverContent
           {...popover.content}
           className={cn(
-            'font-main bg-dark-700 z-50 hidden w-fit rounded-md px-3 py-1.5 text-xs text-balance text-white max-md:block',
+            'font-main bg-dark-700 z-50 hidden w-fit rounded-md px-3 py-1.5 text-xs text-balance text-content-inverse max-md:block',
             popover.content?.className
           )}
         >

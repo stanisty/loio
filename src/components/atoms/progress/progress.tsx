@@ -39,7 +39,7 @@ export const Progress = (props: Props) => {
       >
         <ProgressPrimitive.Indicator
           data-slot="progress-indicator"
-          className={cn('bg-dark-700 h-full w-full flex-1 transition-all', inverse && 'bg-white')}
+          className={cn('bg-dark-700 h-full w-full flex-1 transition-[width,background-color] duration-(--duration-normal) ease-standard', inverse && 'bg-surface-default')}
           style={{ transform: `translateX(-${100 - (value || 0)}%)` }}
         />
       </ProgressPrimitive.Root>

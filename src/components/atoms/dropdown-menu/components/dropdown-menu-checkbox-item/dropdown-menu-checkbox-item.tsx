@@ -21,7 +21,7 @@ export const DropdownMenuCheckboxItem = ({
     <DropdownMenuPrimitive.CheckboxItem
       data-slot="dropdown-menu-checkbox-item"
       className={cn(
-        "group hover:bg-grey-300 relative flex cursor-pointer items-center gap-2 rounded-sm px-2 py-2.5 outline-hidden select-none data-[disabled]:pointer-events-none data-[disabled]:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+        "group hover:bg-grey-300 relative flex cursor-pointer items-center gap-2 rounded-sm px-2 py-2.5 outline-hidden select-none focus-visible:ring-[3px] focus-visible:ring-focus-ring data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
         className
       )}
       checked={checked}
@@ -35,7 +35,7 @@ export const DropdownMenuCheckboxItem = ({
         )}
       >
         <DropdownMenuPrimitive.ItemIndicator>
-          <CheckIcon className={cn('size-4 text-white', checkIconClassName)} />
+          <CheckIcon className={cn('size-4 text-content-inverse', checkIconClassName)} />
         </DropdownMenuPrimitive.ItemIndicator>
       </span>
       {children}

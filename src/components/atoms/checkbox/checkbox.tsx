@@ -19,11 +19,11 @@ export const Checkbox = (props: Props) => {
     <CheckboxPrimitive.Root
       data-slot="checkbox"
       className={cn(
-        'peer border-grey-600 hover:border-dark-800 data-[state=checked]:bg-dark-800 data-[state=checked]:text-dark data-[state=checked]:border-dark-800 data-[state=checked]:border-0!',
-        'focus-visible:border-dark-600',
-        'shrink-0 border shadow-xs transition-[shadow,border] outline-none disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-orange-600',
+        'peer cursor-pointer border-border-default hover:border-content-primary data-[state=checked]:bg-surface-inverse data-[state=checked]:text-content-inverse data-[state=checked]:border-surface-inverse data-[state=checked]:border-0!',
+        'focus-visible:border-dark-600 focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset',
+        'shrink-0 border shadow-xs transition-[box-shadow,border-color,background-color] duration-(--duration-normal) ease-standard outline-none disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-orange-600',
         {
-          'border-grey-800 bg-white-1000 data-[state=checked]:bg-celtic-blue-100 ring-1 ring-transparent transition-all hover:border-sky-200 hover:ring-sky-200 data-[state=checked]:border-transparent data-[state=checked]:hover:opacity-80 data-[state=checked]:hover:ring-transparent':
+          'border-border-strong bg-surface-default data-[state=checked]:bg-content-link ring-1 ring-transparent transition-[box-shadow,border-color,background-color,opacity] hover:border-sky-200 hover:ring-sky-200 data-[state=checked]:border-transparent data-[state=checked]:hover:opacity-80 data-[state=checked]:hover:ring-transparent':
             isV2,
         },
         { 'size-5 rounded-sm': size === '20' },
@@ -37,9 +37,9 @@ export const Checkbox = (props: Props) => {
         className="flex items-center justify-center text-current transition-none"
       >
         {isV2 ? (
-          <InternalCheckIcon className={cn('size-3 text-white', { 'size-2.5': size === '16' })} />
+          <InternalCheckIcon className={cn('size-3 text-content-inverse', { 'size-2.5': size === '16' })} />
         ) : (
-          <CheckIcon className="size-3.5 text-white" />
+          <CheckIcon className="size-3.5 text-content-inverse" />
         )}
       </CheckboxPrimitive.Indicator>
     </CheckboxPrimitive.Root>

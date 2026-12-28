@@ -5,7 +5,7 @@ import { LinkCard } from '@/components/atoms';
 import { BaseLandingSearch } from './base-landing-search';
 
 const meta: Meta<typeof BaseLandingSearch> = {
-  title: 'Components/Organisms/Landing/BaseLandingSearch',
+  title: 'Patterns/Landing/BaseLandingSearch',
   component: BaseLandingSearch,
   tags: ['autodocs'],
 };

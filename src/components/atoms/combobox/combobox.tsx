@@ -38,21 +38,22 @@ type ComboboxContentProps = Omit<ComponentProps<typeof PopoverContent>, 'childre
 const comboboxVariants = tv({
   slots: {
     root: [
-      'font-main relative flex h-9 min-w-0 items-center rounded-md border transition-all outline-none',
+      'font-main relative flex h-9 min-w-0 items-center rounded-md border transition-[border-color,box-shadow,background-color] duration-(--duration-normal) ease-standard outline-none',
       'border-transparent bg-dark-600 text-white-1000',
       '[&:hover:not(:focus-within):not([data-state=open]):not([data-invalid=true]):not([data-disabled=true])]:ring-2 [&:hover:not(:focus-within):not([data-state=open]):not([data-invalid=true]):not([data-disabled=true])]:ring-celtic-blue-100',
-      'focus-within:border-sky-100 focus-within:shadow-focus-dark',
+      'focus-within:border-sky-100 focus-within:shadow-focus-dark focus-within:ring-[3px] focus-within:ring-focus-ring',
       'data-[state=open]:border-sky-100 data-[state=open]:shadow-focus-dark',
-      'data-[invalid=true]:border-[#ef938d] data-[invalid=true]:shadow-none',
-      'data-[disabled=true]:pointer-events-none data-[disabled=true]:border-transparent data-[disabled=true]:bg-dark-600 data-[disabled=true]:text-white-1000 data-[disabled=true]:opacity-50 data-[disabled=true]:shadow-none',
+      'data-[invalid=true]:border-border-error-muted data-[invalid=true]:shadow-none',
+      'data-[disabled=true]:cursor-not-allowed data-[disabled=true]:border-transparent data-[disabled=true]:bg-dark-600 data-[disabled=true]:text-white-1000 data-[disabled=true]:opacity-50 data-[disabled=true]:shadow-none',
     ],
     input: [
       'h-full min-w-0 flex-1 bg-transparent px-3 text-sm font-normal text-white-1000 outline-none placeholder:text-white-750',
       'disabled:cursor-not-allowed disabled:placeholder:text-white-1000',
     ],
     trigger: [
-      'flex h-full shrink-0 items-center justify-center rounded-r-md px-3 text-white-500 outline-none hover:text-white-1000 data-[open=true]:text-white-1000',
-      'disabled:pointer-events-none disabled:opacity-50',
+      'flex h-full shrink-0 items-center justify-center rounded-r-md px-3 text-white-500 outline-none hover:text-white-1000 data-[open=true]:text-white-1000 cursor-pointer',
+      'focus-visible:ring-[3px] focus-visible:ring-focus-ring',
+      'disabled:cursor-not-allowed disabled:opacity-50',
     ],
     triggerIcon: ['size-4'],
     content: ['max-h-100 overflow-hidden rounded-md p-1 outline-none'],
@@ -63,7 +64,7 @@ const comboboxVariants = tv({
     ],
     item: [
       'group relative flex h-8 cursor-pointer items-center gap-2 rounded-sm px-2 text-sm font-medium outline-none select-none',
-      'data-[disabled=true]:pointer-events-none data-[disabled=true]:opacity-50',
+      'data-[disabled=true]:cursor-not-allowed data-[disabled=true]:opacity-50',
       'text-white-1000 hover:bg-dark-600 hover:text-white-1000 data-[selected=true]:bg-dark-600 data-[selected=true]:text-white-1000',
     ],
     itemIndicator: [

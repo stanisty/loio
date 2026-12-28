@@ -17,7 +17,13 @@ export const Logo = (props: Props) => {
     const { Component, className, ...rest } = props.logoWrapper;
 
     return (
-      <Component {...rest} className={cn('cursor-pointer outline-none', className)}>
+      <Component
+        {...rest}
+        className={cn(
+          'cursor-pointer outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset rounded-md',
+          className
+        )}
+      >
         {props.logo}
       </Component>
     );

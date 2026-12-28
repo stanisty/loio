@@ -21,7 +21,7 @@ const items = [
 ];
 
 const meta: Meta<typeof Faq> = {
-  title: 'Components/Organisms/Dynamic Sections/Faq',
+  title: 'Patterns/Dynamic Sections/Faq',
   component: Faq,
   tags: ['autodocs'],
   argTypes: {

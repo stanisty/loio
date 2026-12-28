@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { BaseLandingHeader, LinkCard } from '@/components';
 
 const meta: Meta = {
-  title: 'Components/Organisms/Landing/BaseLandingHeader',
+  title: 'Patterns/Landing/BaseLandingHeader',
   component: BaseLandingHeader,
   tags: ['autodocs'],
 };

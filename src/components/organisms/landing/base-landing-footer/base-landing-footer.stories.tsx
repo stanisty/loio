@@ -3,7 +3,7 @@ import { BaseLandingFooter } from './base-landing-footer';
 import { LinkedInIcon, XIcon } from '@/icons';
 
 const meta: Meta<typeof BaseLandingFooter> = {
-  title: 'Components/Organisms/Landing/BaseLandingFooter',
+  title: 'Patterns/Landing/BaseLandingFooter',
   component: BaseLandingFooter,
   decorators: [
     (Story) => (

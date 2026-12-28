@@ -101,7 +101,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>((props, ref) => {
           className={cn(
             isXL
               ? [
-                  'text-dark-200 absolute top-2 pl-4 text-xs transition-all duration-200',
+                  'text-dark-200 absolute top-2 pl-4 text-xs transition-[color,opacity,transform] duration-(--duration-normal) ease-standard',
                   leftIcon && 'pl-8',
                   !isFocused && !hasValue && 'top-4',
                 ]
@@ -167,7 +167,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>((props, ref) => {
       <label
         htmlFor={id}
         className={cn(
-          'text-system-error mt-0 block h-0 overflow-clip text-xs transition-[height,margin-top] duration-400',
+          'text-system-error mt-0 block h-0 overflow-clip text-xs transition-[height,margin-top] duration-(--duration-moderate)',
           error && 'mt-2 h-4'
         )}
         id={`${id}-error`}

@@ -76,9 +76,9 @@ export const List = (props: OmittedProps) => {
 
   return (
     <li
-      onClick={onClick}
       className={cn(
-        'hover:bg-grey-100 border-grey-600 max-md:border-grey-600 flex h-16 gap-4 border border-t-transparent bg-white px-4 py-3 transition-[background-color] duration-300 max-md:items-center max-md:gap-2 max-md:rounded-lg max-md:border max-md:pr-1',
+        'relative',
+        'hover:bg-grey-100 border-grey-600 max-md:border-grey-600 flex h-16 gap-4 border border-t-transparent bg-surface-default px-4 py-3 transition-[background-color] duration-(--duration-slow) max-md:items-center max-md:gap-2 max-md:rounded-lg max-md:border max-md:pr-1',
         isFirst ? 'border-grey-600 rounded-t-lg border-t' : 'border-t-0',
         isLast && 'rounded-b-lg',
         isOpened && 'bg-grey-100',
@@ -88,22 +88,23 @@ export const List = (props: OmittedProps) => {
         wrapperClassName
       )}
     >
-      {processingLabel && (
+      {(processingLabel || onClick) && (
         <button
           type="button"
-          aria-label={`${document.name}, ${processingLabel.toLowerCase()}`}
-          className="focus-visible:ring-ring absolute inset-0 z-3 cursor-pointer rounded-[inherit] outline-none focus-visible:ring-[3px]"
+          aria-label={processingLabel ? `${document.name}, ${processingLabel.toLowerCase()}` : document.name}
+          onClick={() => onClick?.()}
+          className="focus-visible:ring-focus-ring absolute inset-0 z-3 cursor-pointer rounded-[inherit] outline-none focus-visible:ring-[3px]"
         />
       )}
       <div className="flex min-w-60 flex-1 items-center justify-center gap-4 max-md:min-w-0 max-md:gap-3">
         {!uploading ? (
-          <div className="max-md:border-grey-500 max-md:rounded-xs-2 relative h-10 w-7.5 overflow-hidden bg-white max-md:h-10 max-md:w-10 max-md:border">
+          <div className="max-md:border-grey-500 max-md:rounded-xs-2 relative h-10 w-7.5 overflow-hidden bg-surface-default max-md:h-10 max-md:w-10 max-md:border">
             <Image src={document.thumbnailUrl} alt={document.name} fill className="rounded-xs-2 object-cover" />
           </div>
         ) : (
           <div
             className={cn(
-              'flex h-10 w-7.5 items-center justify-center gap-1 rounded-lg bg-white transition-transform duration-300 group-hover:translate-y-10 max-md:w-10',
+              'flex h-10 w-7.5 items-center justify-center gap-1 rounded-lg bg-surface-default transition-transform duration-(--duration-slow) group-hover:translate-y-10 max-md:w-10',
               isOpened && 'translate-y-10'
             )}
           >
@@ -128,7 +129,7 @@ export const List = (props: OmittedProps) => {
 
       <div className="flex flex-auto items-center justify-end gap-2 max-lg:flex-none">
         {processingLabel && (
-          <span className="border-grey-600 rounded-xs-2 text-1.5xs text-dark-600 font-regular flex items-center gap-1 border bg-white p-[7px] leading-3 whitespace-nowrap">
+          <span className="border-grey-600 rounded-xs-2 text-1.5xs text-dark-600 font-regular flex items-center gap-1 border bg-surface-default p-[7px] leading-3 whitespace-nowrap">
             <LoaderFeathersIcon className="text-dark-800 size-4 animate-[spin_1s_steps(8)_infinite]" />
             {processingLabel}
           </span>
@@ -137,7 +138,7 @@ export const List = (props: OmittedProps) => {
         {!uploading && !processingLabel && (
           <div
             className={cn(
-              'flex w-26.25 flex-1 items-center justify-end gap-2 opacity-0 transition-[opacity] duration-300 group-hover:opacity-100 max-md:hidden',
+              'flex w-26.25 flex-1 items-center justify-end gap-2 opacity-0 transition-[opacity] duration-(--duration-slow) group-hover:opacity-100 max-md:hidden',
               isOpened && 'opacity-100'
             )}
           >

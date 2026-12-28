@@ -59,7 +59,7 @@ export const MenuItem = memo((props: Props) => {
   }
 
   return (
-    <li className={cn('hover:transition-[background-color] duration-300 rounded-md', isOpened && 'bg-grey-100')}>
+    <li className={cn('hover:transition-[background-color] duration-(--duration-slow) rounded-md', isOpened && 'bg-grey-100')}>
       <HoverCard openDelay={100} onOpenChange={setIsOpened} open={isOpened}>
         <HoverCardTrigger asChild>
           <Wrapper
@@ -74,7 +74,7 @@ export const MenuItem = memo((props: Props) => {
             {content && (
               <ChevronMIcon
                 className={cn(
-                  'transition-rotate duration-300 -translate-y-0.5',
+                  'transition-rotate duration-(--duration-slow) -translate-y-0.5',
                   isOpened && 'rotate-180',
                   isBurger && '-rotate-90'
                 )}

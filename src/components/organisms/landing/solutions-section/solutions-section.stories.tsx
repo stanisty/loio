@@ -4,7 +4,7 @@ import { EditContentIcon, SignLineIcon } from '@/icons';
 import { SolutionsSection } from './solutions-section';
 
 const meta: Meta<typeof SolutionsSection> = {
-  title: 'Components/Organisms/Landing/SolutionsSection',
+  title: 'Patterns/Landing/SolutionsSection',
   component: SolutionsSection,
   tags: ['autodocs'],
   argTypes: {

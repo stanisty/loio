@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Comparison } from './comparison';
 
 const meta: Meta<typeof Comparison> = {
-  title: 'Components/Organisms/Dynamic Sections/Comparison',
+  title: 'Patterns/Dynamic Sections/Comparison',
   component: Comparison,
   tags: ['autodocs'],
   argTypes: {

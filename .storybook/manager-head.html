@@ -1,0 +1,101 @@
+<title>Loio Design System</title>
+<script>
+  (function () {
+    var TITLE = 'Loio Design System';
+    var apply = function () {
+      if (document.title !== TITLE) document.title = TITLE;
+    };
+    apply();
+    document.addEventListener('DOMContentLoaded', apply);
+    var titleEl = document.querySelector('title');
+    if (titleEl) {
+      new MutationObserver(apply).observe(titleEl, { childList: true, characterData: true, subtree: true });
+    }
+    new MutationObserver(apply).observe(document.documentElement, { childList: true, subtree: true });
+    setInterval(apply, 500);
+  })();
+</script>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+<link rel="preload" href="./fonts/Geist.ttf" as="font" type="font/ttf" crossorigin />
+<style>
+  @font-face {
+    font-family: 'Geist';
+    src: url('./fonts/Geist.ttf') format('truetype');
+    font-weight: 100 880;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Geist';
+    src: url('./fonts/Geist-Italic.ttf') format('truetype');
+    font-weight: 100 880;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  html,
+  body,
+  #root,
+  .sidebar-container,
+  .sidebar-header,
+  button,
+  input,
+  a {
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  }
+
+  /* Quiet Linear/Notion chrome */
+  .sidebar-container {
+    border-right: 1px solid var(--loio-border, #ebebeb) !important;
+    box-shadow: none !important;
+  }
+
+  .sidebar-header {
+    padding: 12px 12px 8px !important;
+  }
+
+  .sidebar-header img {
+    height: 22px !important;
+    width: 22px !important;
+    border-radius: 6px;
+  }
+
+  .search-field input,
+  input[placeholder='Search'] {
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    font-size: 13px !important;
+  }
+
+  [data-selected='true'],
+  .sidebar-item[data-selected='true'] {
+    border-radius: 8px !important;
+  }
+
+  a[data-selected='true'] {
+    background: rgba(216, 239, 117, 0.35) !important;
+    color: inherit !important;
+  }
+
+  /* Subtle v1 badge next to the brand title */
+  .sidebar-header a[href*='introduction'] {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sidebar-header a[href*='introduction']::after {
+    content: 'v1';
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 6px;
+    border: 1px solid #ebebeb;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: #666;
+    line-height: 1.2;
+  }
+</style>

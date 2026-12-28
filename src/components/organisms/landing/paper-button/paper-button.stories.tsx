@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { PaperButton } from './paper-button';
 
 const meta: Meta<typeof PaperButton> = {
-  title: 'Components/Organisms/Landing/PaperButton',
+  title: 'Patterns/Landing/PaperButton',
   component: PaperButton,
   tags: ['autodocs'],
   argTypes: {

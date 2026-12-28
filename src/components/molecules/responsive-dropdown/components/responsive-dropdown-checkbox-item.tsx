@@ -34,7 +34,7 @@ export const ResponsiveDropdownCheckboxItem = (props: ResponsiveDropdownCheckbox
             containerClassName
           )}
         >
-          {checked && <CheckIcon className="size-3 text-white" />}
+          {checked && <CheckIcon className="size-3 text-content-inverse" />}
         </span>
         {children}
       </button>

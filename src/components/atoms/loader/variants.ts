@@ -10,7 +10,7 @@ export const loaderVariants = tv({
       xl: 'w-16 h-16',
     },
     color: {
-      white: 'text-white',
+      white: 'text-content-inverse',
       dark: 'text-dark-500',
       green: 'text-green-500',
       gray: 'text-gray-500',

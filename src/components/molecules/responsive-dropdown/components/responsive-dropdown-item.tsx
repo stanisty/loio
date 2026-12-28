@@ -24,8 +24,8 @@ export const ResponsiveDropdownItem = (props: ResponsiveDropdownItemProps) => {
     return (
       <button
         className={cn([
-          'font-main flex w-full items-center gap-3 rounded-md px-2 py-3 text-left text-sm font-medium focus-visible:outline-none',
-          disabled ? 'cursor-not-allowed opacity-50' : 'hover:bg-grey-200 active:bg-grey-300',
+          'font-main flex w-full items-center gap-3 rounded-md px-2 py-3 text-left text-sm font-medium outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset',
+          disabled ? 'cursor-not-allowed opacity-50' : 'cursor-pointer hover:bg-grey-200 active:bg-grey-300',
           variant === 'destructive' && 'text-red-600',
           className,
         ])}

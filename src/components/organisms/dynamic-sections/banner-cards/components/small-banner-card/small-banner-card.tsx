@@ -32,7 +32,7 @@ export const SmallBannerCard = ({ title, description, icon, href, className }: P
     <Link
       href={href}
       className={cn(
-        'group border-grey-400 flex flex-col items-start gap-6 rounded-md border bg-white px-5 pt-5 pb-6 text-left transition-all',
+        'group border-grey-400 flex flex-col items-start gap-6 rounded-md border bg-surface-default px-5 pt-5 pb-6 text-left transition-[border-radius,background-color,opacity] duration-(--duration-slow) ease-standard',
         'hover:border-grey-200 hover:bg-grey-200 active:border-grey-200 active:bg-grey-200 active:shadow-[0_0_0_1px_white,0_0_0_3px_var(--color-sky-200)]',
         className
       )}

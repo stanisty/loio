@@ -12,6 +12,7 @@ type Props = ComponentProps<typeof DropdownMenuPrimitive.Item> & {
 const dropdownMenuItemVariants = tv({
   base: [
     'text-sm font-medium h-9 flex gap-2 items-center px-2 py-2 outline-0 rounded-sm cursor-pointer',
+    'focus-visible:ring-[3px] focus-visible:ring-focus-ring',
     'data-[disabled]:cursor-not-allowed data-[disabled]:hover:bg-transparent',
   ],
   variants: {
@@ -21,11 +22,11 @@ const dropdownMenuItemVariants = tv({
         ' data-[disabled]:[&>svg]:text-grey-700 data-[disabled]:hover:[&>svg]:text-grey-700 data-[disabled]:text-grey-700',
       ],
       dark: [
-        'text-white border-border bg-dark-700 hover:bg-dark-600 [&>svg]:text-white',
+        'text-content-inverse border-border bg-dark-700 hover:bg-dark-600 [&>svg]:text-content-inverse',
         'data-[disabled]:text-dark-0 data-[disabled]:[&>svg]:text-dark-0',
       ],
       black: [
-        'text-white border-border bg-dark-800 hover:bg-dark-700 [&>svg]:text-white',
+        'text-content-inverse border-border bg-dark-800 hover:bg-dark-700 [&>svg]:text-content-inverse',
         'data-[disabled]:text-dark-0 data-[disabled]:[&>svg]:text-dark-0',
       ],
     },

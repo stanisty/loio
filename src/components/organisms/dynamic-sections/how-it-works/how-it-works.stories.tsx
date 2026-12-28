@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { HowItWorks } from './how-it-works';
 
 const meta: Meta<typeof HowItWorks> = {
-  title: 'Components/Organisms/Dynamic Sections/HowItWorks',
+  title: 'Patterns/Dynamic Sections/HowItWorks',
   component: HowItWorks,
   tags: ['autodocs'],
   argTypes: {

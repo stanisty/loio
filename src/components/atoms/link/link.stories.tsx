@@ -27,5 +27,6 @@ export const Basic: Story = {
     children: 'Learn more',
     color: 'blue',
     size: 'sm',
+    href: '#',
   },
 };

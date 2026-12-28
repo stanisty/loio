@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { FeatureBlock } from './feature-block';
 
 const meta: Meta<typeof FeatureBlock> = {
-  title: 'Components/Organisms/Landing/FeatureBlock',
+  title: 'Patterns/Landing/FeatureBlock',
   component: FeatureBlock,
   tags: ['autodocs'],
   argTypes: {

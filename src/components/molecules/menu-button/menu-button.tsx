@@ -6,7 +6,7 @@ import { cva } from 'class-variance-authority';
 import { getBadgeCount } from '@/utils';
 import { AmountBadge } from '../amount-badge';
 
-const buttonVariants = cva('w-full max-w-[192px] text-sm focus-visible:ring-0 focus-visible:ring-offset-0', {
+const buttonVariants = cva('w-full max-w-[192px] text-sm', {
   variants: {
     state: {
       default: 'text-dark-500',

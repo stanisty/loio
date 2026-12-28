@@ -29,7 +29,7 @@ export const CalendarDayButton = (props: ComponentProps<typeof DayButton>) => {
       className={cn(
         defaultClassNames.day,
         'size-8 text-dark-800 w-full aspect-square min-w-[--cell-size] rounded-md text-sm font-normal leading-none hover:bg-grey-400 transition-colors',
-        'data-[selected-single=true]:bg-dark-800 data-[selected-single=true]:text-white',
+        'data-[selected-single=true]:bg-dark-800 data-[selected-single=true]:text-content-inverse',
         'data-[outside=true]:text-dark-400 data-[outside=true]:opacity-50',
         'data-[selected-single=true]:data-[outside=true]:bg-grey-400',
         'data-[selected-single=true]:data-[outside=true]:text-dark-800',

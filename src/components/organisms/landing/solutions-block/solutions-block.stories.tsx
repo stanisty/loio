@@ -4,7 +4,7 @@ import { EditContentIcon } from '@/icons';
 import { SolutionsBlock } from './solutions-block';
 
 const meta: Meta<typeof SolutionsBlock> = {
-  title: 'Components/Organisms/Landing/SolutionsBlock',
+  title: 'Patterns/Landing/SolutionsBlock',
   component: SolutionsBlock,
   tags: ['autodocs'],
   argTypes: {

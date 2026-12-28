@@ -2,7 +2,7 @@ import { CtaButton } from './cta-button';
 import { type Meta, type StoryObj } from '@storybook/react-vite';
 
 const meta: Meta<typeof CtaButton> = {
-  title: 'Components/Organisms/Landing/CtaButton',
+  title: 'Patterns/Landing/CtaButton',
   component: CtaButton,
   tags: ['autodocs'],
   argTypes: {

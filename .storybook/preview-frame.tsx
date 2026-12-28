@@ -67,8 +67,11 @@ const rewritePublicAssets = () => {
   });
 };
 
-export const PreviewFrame = ({ children }: { children: ReactNode }) => {
+export const PreviewFrame = ({ children, theme = 'light' }: { children: ReactNode; theme?: 'light' | 'dark' }) => {
   document.body.classList.add('tailwind');
+  document.documentElement.dataset.theme = theme;
+  document.body.dataset.theme = theme;
+  document.body.classList.toggle('dark', theme === 'dark');
 
   useEffect(() => {
     rewritePublicAssets();

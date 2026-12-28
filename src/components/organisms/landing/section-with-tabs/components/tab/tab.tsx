@@ -22,7 +22,7 @@ export const Tab = ({ title, description, selected, Icon, onClick }: Props) => (
     )}
     <div className="flex flex-col">
       <p className="text-dark-700 text-xl font-semibold">{title}</p>
-      <div className={cn('grid transition-all duration-300', selected ? 'mt-1 grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0')}>
+      <div className={cn('grid transition-[grid-template-rows,opacity,margin] duration-(--duration-slow) ease-standard', selected ? 'mt-1 grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0')}>
         <div className="overflow-hidden">
           <p className="font-regular text-dark-400 text-sm">{description}</p>
         </div>

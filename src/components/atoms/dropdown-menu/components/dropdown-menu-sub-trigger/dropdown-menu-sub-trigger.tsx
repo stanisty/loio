@@ -11,7 +11,7 @@ interface DropdownMenuSubTriggerProps extends ComponentProps<typeof DropdownMenu
 
 const dropdownMenuSubTriggerVariants = tv({
   base: [
-    'flex cursor-default items-center rounded-sm px-2 py-1.5 outline-hidden select-none data-[inset]:pl-8',
+    'flex cursor-pointer items-center rounded-sm px-2 py-1.5 outline-hidden select-none data-[inset]:pl-8 hover:bg-grey-300 focus-visible:ring-[3px] focus-visible:ring-focus-ring',
     'font-medium text-sm',
   ],
   variants: {
@@ -24,12 +24,12 @@ const dropdownMenuSubTriggerVariants = tv({
       dark: [
         'border-border',
         'data-[state=open]:bg-dark-600',
-        'text-white [&>svg]:text-white hover:[&>svg]:text-white',
+        'text-content-inverse [&>svg]:text-content-inverse hover:[&>svg]:text-content-inverse',
       ],
       black: [
         'border-border',
         'data-[state=open]:bg-dark-700',
-        'text-white [&>svg]:text-white hover:[&>svg]:text-white',
+        'text-content-inverse [&>svg]:text-content-inverse hover:[&>svg]:text-content-inverse',
       ],
     },
   },

@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Features } from './features';
 
 const meta: Meta<typeof Features> = {
-  title: 'Components/Organisms/Landing/Features',
+  title: 'Patterns/Landing/Features',
   component: Features,
   tags: ['autodocs'],
 };

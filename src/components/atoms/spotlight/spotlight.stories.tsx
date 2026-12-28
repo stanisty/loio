@@ -21,7 +21,7 @@ const SpotlightDemo = () => {
   }, []);
 
   const row = (
-    <div className="flex items-center justify-between rounded-md border border-grey-600 bg-white px-4 py-3">
+    <div className="flex items-center justify-between rounded-md border border-grey-600 bg-surface-default px-4 py-3">
       <span className="text-sm font-medium text-dark-800">Lease agreement</span>
       <Button size="sm" variant="outline">
         Open

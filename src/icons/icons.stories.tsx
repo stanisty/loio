@@ -45,7 +45,7 @@ const IconsGallery = () => {
 };
 
 const meta: Meta<typeof IconsGallery> = {
-  title: 'Icons/All Icons',
+  title: 'Foundations/Icons',
   component: IconsGallery,
 };
 

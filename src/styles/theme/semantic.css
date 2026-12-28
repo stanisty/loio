@@ -1,0 +1,75 @@
+@theme inline {
+  /*!* Surface *!*/
+  --color-surface-default: var(--color-white-1000);
+  --color-surface-muted: var(--color-grey-200);
+  --color-surface-subtle: var(--color-grey-100);
+  --color-surface-raised: var(--color-white-1000);
+  --color-surface-sunken: var(--color-grey-300);
+  --color-surface-inverse: var(--color-dark-800);
+  --color-surface-overlay: var(--color-white-1000);
+  --color-surface-disabled: var(--color-grey-100);
+
+  /*!* Content *!*/
+  --color-content-primary: var(--color-dark-800);
+  --color-content-secondary: var(--color-dark-400);
+  --color-content-muted: var(--color-dark-200);
+  --color-content-disabled: var(--color-dark-100);
+  --color-content-inverse: var(--color-white-1000);
+  --color-content-link: var(--color-celtic-blue-100);
+  --color-content-link-hover: var(--color-byzantine);
+  --color-content-link-pressed: var(--color-celtic-blue-200);
+
+  /*!* Action *!*/
+  --color-action-primary: var(--color-grass-green-100);
+  --color-action-primary-hover: var(--color-grass-green-200);
+  --color-action-primary-pressed: var(--color-grass-green-300);
+  --color-action-primary-foreground: var(--color-dark-800);
+  --color-action-primary-disabled: var(--color-tea-300);
+  --color-action-secondary: var(--color-grey-300);
+  --color-action-secondary-hover: var(--color-grey-500);
+  --color-action-secondary-pressed: var(--color-grey-600);
+  --color-action-secondary-foreground: var(--color-dark-800);
+  --color-action-danger: var(--color-system-error);
+  --color-action-danger-hover: var(--color-system-error-600);
+  --color-action-danger-pressed: var(--color-system-error-600);
+  --color-action-danger-foreground: var(--color-white-1000);
+  --color-action-ghost-hover: var(--color-grey-300);
+  --color-action-ghost-pressed: var(--color-grey-400);
+
+  /*!* Border *!*/
+  --color-border-default: var(--color-grey-600);
+  --color-border-strong: var(--color-grey-800);
+  --color-border-muted: var(--color-grey-500);
+  --color-border-focus: var(--color-celtic-blue-100);
+  --color-border-error: var(--color-system-error);
+  --color-border-error-muted: var(--color-system-error-100);
+
+  /*!* Focus *!*/
+  --color-focus-ring: var(--color-ring);
+  --color-focus-ring-offset: var(--color-background);
+  --color-focus-border: var(--color-celtic-blue-100);
+
+  /*!* Status *!*/
+  --color-status-error: var(--color-system-error);
+  --color-status-error-strong: var(--color-system-error-600);
+  --color-status-error-muted: var(--color-system-error-100);
+  --color-status-error-surface: var(--color-expired-bg);
+  --color-status-success: var(--color-signed-text);
+  --color-status-success-surface: var(--color-signed-bg);
+  --color-status-warning: var(--color-waiting-for-you-text);
+  --color-status-warning-surface: var(--color-waiting-for-you-bg);
+  --color-status-info: var(--color-celtic-blue-100);
+  --color-status-info-surface: var(--color-sky-100);
+  --color-status-neutral: var(--color-in-progress-text);
+  --color-status-neutral-surface: var(--color-in-progress-bg);
+
+  /*!* shadcn / leftover utility aliases so Tailwind v4 generates CSS *!*/
+  --color-muted: var(--color-surface-muted);
+  --color-muted-foreground: var(--color-content-secondary);
+  --color-popover: var(--color-surface-overlay);
+  --color-popover-foreground: var(--color-content-primary);
+  --color-accent: var(--color-action-secondary);
+  --color-accent-foreground: var(--color-content-primary);
+  --color-in-progress: var(--color-in-progress-text);
+  --color-dark: var(--color-dark-800);
+}

@@ -20,7 +20,7 @@ type HTMLInputProps = ComponentProps<'input'>;
 // Uses focus-within so the ring shows when the inner contenteditable is focused.
 const wrapperVariants = cva(
   [
-    'relative flex min-w-0 w-full items-center rounded-md border transition-all cursor-text',
+    'relative flex min-w-0 w-full items-center rounded-md border transition-[border-color,box-shadow,background-color] duration-(--duration-normal) ease-standard cursor-text',
     '[&:hover:not(:focus-within)]:ring-ring [&:hover:not(:focus-within)]:ring-[1px]',
     'focus-within:border-celtic-blue-100 focus-within:ring-[3px] focus-within:ring-ring focus-within:ring-offset-1 focus-within:ring-offset-background',
     'aria-invalid:ring-orange-100 aria-invalid:border-system-error',
@@ -34,7 +34,7 @@ const wrapperVariants = cva(
         sm: 'h-9 px-4',
       },
       color: {
-        default: 'bg-white border-grey-500',
+        default: 'bg-surface-default border-grey-500',
         grey: 'bg-grey-300 border-grey-300',
       },
     },

@@ -5,7 +5,7 @@ When stories change, the live list is `http://localhost:6006/index.json` for the
 
 ## Stories
 
-105 stories under 83 titles, plus 70 generated docs pages.
+108 stories under 86 titles, plus generated docs pages. Getting Started, Foundations, Components, and Patterns are separate sidebar groups.
 
 - Story page: `iframe.html?id=<story id>&viewMode=story`
 - Docs page: `iframe.html?id=<docs id>&viewMode=docs`
@@ -14,6 +14,8 @@ When stories change, the live list is `http://localhost:6006/index.json` for the
 
 | Title | Story | Story id | Docs id | Source |
 | --- | --- | --- | --- | --- |
+| Getting Started/Introduction | Introduction | `getting-started-introduction--introduction` | `-` | `src/getting-started/introduction.stories.tsx` |
+| Getting Started/Brand | Brand | `getting-started-brand--brand` | `getting-started-brand--docs` | `src/getting-started/brand.stories.tsx` |
 | Components/Atoms/Accordion | Basic | `components-atoms-accordion--basic` | `components-atoms-accordion--docs` | `src/components/atoms/accordion/accordion.stories.tsx` |
 | Components/Atoms/Avatar | Multiple | `components-atoms-avatar--multiple` | `components-atoms-avatar--docs` | `src/components/atoms/avatar/avatar.stories.tsx` |
 | Components/Atoms/Avatar | Single | `components-atoms-avatar--single` | `components-atoms-avatar--docs` | `src/components/atoms/avatar/avatar.stories.tsx` |
@@ -86,39 +88,40 @@ When stories change, the live list is `http://localhost:6006/index.json` for the
 | Components/Organisms/Cards/Cards Section | Basic | `components-organisms-cards-cards-section--basic` | `components-organisms-cards-cards-section--docs` | `src/components/organisms/cards/cards-section/cards-section.stories.tsx` |
 | Components/Organisms/Cards/DocumentCard | Basic | `components-organisms-cards-documentcard--basic` | `components-organisms-cards-documentcard--docs` | `src/components/organisms/cards/document-card/document-card.stories.tsx` |
 | Components/Organisms/Cards/TemplateCard | Basic | `components-organisms-cards-templatecard--basic` | `components-organisms-cards-templatecard--docs` | `src/components/organisms/cards/template-card/template-card.stories.tsx` |
-| Components/Organisms/Dynamic Sections/BannerCards | Basic | `components-organisms-dynamic-sections-bannercards--basic` | `components-organisms-dynamic-sections-bannercards--docs` | `src/components/organisms/dynamic-sections/banner-cards/banner-cards.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Comparison | Basic | `components-organisms-dynamic-sections-comparison--basic` | `components-organisms-dynamic-sections-comparison--docs` | `src/components/organisms/dynamic-sections/comparison/comparison.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Cta | Banner | `components-organisms-dynamic-sections-cta--banner` | `components-organisms-dynamic-sections-cta--docs` | `src/components/organisms/dynamic-sections/cta/cta.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Cta | Basic | `components-organisms-dynamic-sections-cta--basic` | `components-organisms-dynamic-sections-cta--docs` | `src/components/organisms/dynamic-sections/cta/cta.stories.tsx` |
-| Components/Organisms/Dynamic Sections/CustomHtml | Basic | `components-organisms-dynamic-sections-customhtml--basic` | `components-organisms-dynamic-sections-customhtml--docs` | `src/components/organisms/dynamic-sections/custom-html/custom-html.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Faq | Accordion | `components-organisms-dynamic-sections-faq--accordion` | `components-organisms-dynamic-sections-faq--docs` | `src/components/organisms/dynamic-sections/faq/faq.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Faq | Basic | `components-organisms-dynamic-sections-faq--basic` | `components-organisms-dynamic-sections-faq--docs` | `src/components/organisms/dynamic-sections/faq/faq.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Features | Basic | `components-organisms-dynamic-sections-features--basic` | `components-organisms-dynamic-sections-features--docs` | `src/components/organisms/dynamic-sections/features/features.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Hero | Basic | `components-organisms-dynamic-sections-hero--basic` | `components-organisms-dynamic-sections-hero--docs` | `src/components/organisms/dynamic-sections/hero/hero.stories.tsx` |
-| Components/Organisms/Dynamic Sections/HowItWorks | Basic | `components-organisms-dynamic-sections-howitworks--basic` | `components-organisms-dynamic-sections-howitworks--docs` | `src/components/organisms/dynamic-sections/how-it-works/how-it-works.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Promo | Basic | `components-organisms-dynamic-sections-promo--basic` | `components-organisms-dynamic-sections-promo--docs` | `src/components/organisms/dynamic-sections/promo/promo.stories.tsx` |
-| Components/Organisms/Dynamic Sections/SecureTrusted | Basic | `components-organisms-dynamic-sections-securetrusted--basic` | `components-organisms-dynamic-sections-securetrusted--docs` | `src/components/organisms/dynamic-sections/secure-trusted/secure-trusted.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Solutions | Basic | `components-organisms-dynamic-sections-solutions--basic` | `components-organisms-dynamic-sections-solutions--docs` | `src/components/organisms/dynamic-sections/solutions/solutions.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Table | Checklist | `components-organisms-dynamic-sections-table--checklist` | `components-organisms-dynamic-sections-table--docs` | `src/components/organisms/dynamic-sections/table/table.stories.tsx` |
-| Components/Organisms/Dynamic Sections/Table | Comparing Plans | `components-organisms-dynamic-sections-table--comparing-plans` | `components-organisms-dynamic-sections-table--docs` | `src/components/organisms/dynamic-sections/table/table.stories.tsx` |
-| Components/Organisms/Landing/BaseLandingFooter | Basic | `components-organisms-landing-baselandingfooter--basic` | `-` | `src/components/organisms/landing/base-landing-footer/base-landing-footer.stories.tsx` |
-| Components/Organisms/Landing/BaseLandingHeader | Basic | `components-organisms-landing-baselandingheader--basic` | `components-organisms-landing-baselandingheader--docs` | `src/components/organisms/landing/base-landing-header/base-landing-header.stories.tsx` |
-| Components/Organisms/Landing/BaseLandingSearch | Basic | `components-organisms-landing-baselandingsearch--basic` | `components-organisms-landing-baselandingsearch--docs` | `src/components/organisms/landing/base-landing-search/base-landing-search.stories.tsx` |
-| Components/Organisms/Landing/CtaButton | Basic | `components-organisms-landing-ctabutton--basic` | `components-organisms-landing-ctabutton--docs` | `src/components/organisms/landing/cta-button/cta-button.stories.tsx` |
-| Components/Organisms/Landing/FeatureBlock | Basic | `components-organisms-landing-featureblock--basic` | `components-organisms-landing-featureblock--docs` | `src/components/organisms/landing/feature-block/feature-block.stories.tsx` |
-| Components/Organisms/Landing/Features | Basic | `components-organisms-landing-features--basic` | `components-organisms-landing-features--docs` | `src/components/organisms/landing/features/features.stories.tsx` |
-| Components/Organisms/Landing/PaperButton | Basic | `components-organisms-landing-paperbutton--basic` | `components-organisms-landing-paperbutton--docs` | `src/components/organisms/landing/paper-button/paper-button.stories.tsx` |
-| Components/Organisms/Landing/SectionWithTabs | Basic | `components-organisms-landing-sectionwithtabs--basic` | `components-organisms-landing-sectionwithtabs--docs` | `src/components/organisms/landing/section-with-tabs/section-with-tabs.stories.tsx` |
-| Components/Organisms/Landing/SolutionsBlock | Basic | `components-organisms-landing-solutionsblock--basic` | `components-organisms-landing-solutionsblock--docs` | `src/components/organisms/landing/solutions-block/solutions-block.stories.tsx` |
-| Components/Organisms/Landing/SolutionsSection | Basic | `components-organisms-landing-solutionssection--basic` | `components-organisms-landing-solutionssection--docs` | `src/components/organisms/landing/solutions-section/solutions-section.stories.tsx` |
-| Components/Organisms/Landing/UploadArea | Basic | `components-organisms-landing-uploadarea--basic` | `components-organisms-landing-uploadarea--docs` | `src/components/organisms/landing/upload-area/upload-area.stories.tsx` |
+| Patterns/Dynamic Sections/BannerCards | Basic | `patterns-dynamic-sections-bannercards--basic` | `patterns-dynamic-sections-bannercards--docs` | `src/components/organisms/dynamic-sections/banner-cards/banner-cards.stories.tsx` |
+| Patterns/Dynamic Sections/Comparison | Basic | `patterns-dynamic-sections-comparison--basic` | `patterns-dynamic-sections-comparison--docs` | `src/components/organisms/dynamic-sections/comparison/comparison.stories.tsx` |
+| Patterns/Dynamic Sections/Cta | Banner | `patterns-dynamic-sections-cta--banner` | `patterns-dynamic-sections-cta--docs` | `src/components/organisms/dynamic-sections/cta/cta.stories.tsx` |
+| Patterns/Dynamic Sections/Cta | Basic | `patterns-dynamic-sections-cta--basic` | `patterns-dynamic-sections-cta--docs` | `src/components/organisms/dynamic-sections/cta/cta.stories.tsx` |
+| Patterns/Dynamic Sections/CustomHtml | Basic | `patterns-dynamic-sections-customhtml--basic` | `patterns-dynamic-sections-customhtml--docs` | `src/components/organisms/dynamic-sections/custom-html/custom-html.stories.tsx` |
+| Patterns/Dynamic Sections/Faq | Accordion | `patterns-dynamic-sections-faq--accordion` | `patterns-dynamic-sections-faq--docs` | `src/components/organisms/dynamic-sections/faq/faq.stories.tsx` |
+| Patterns/Dynamic Sections/Faq | Basic | `patterns-dynamic-sections-faq--basic` | `patterns-dynamic-sections-faq--docs` | `src/components/organisms/dynamic-sections/faq/faq.stories.tsx` |
+| Patterns/Dynamic Sections/Features | Basic | `patterns-dynamic-sections-features--basic` | `patterns-dynamic-sections-features--docs` | `src/components/organisms/dynamic-sections/features/features.stories.tsx` |
+| Patterns/Dynamic Sections/Hero | Basic | `patterns-dynamic-sections-hero--basic` | `patterns-dynamic-sections-hero--docs` | `src/components/organisms/dynamic-sections/hero/hero.stories.tsx` |
+| Patterns/Dynamic Sections/HowItWorks | Basic | `patterns-dynamic-sections-howitworks--basic` | `patterns-dynamic-sections-howitworks--docs` | `src/components/organisms/dynamic-sections/how-it-works/how-it-works.stories.tsx` |
+| Patterns/Dynamic Sections/Promo | Basic | `patterns-dynamic-sections-promo--basic` | `patterns-dynamic-sections-promo--docs` | `src/components/organisms/dynamic-sections/promo/promo.stories.tsx` |
+| Patterns/Dynamic Sections/SecureTrusted | Basic | `patterns-dynamic-sections-securetrusted--basic` | `patterns-dynamic-sections-securetrusted--docs` | `src/components/organisms/dynamic-sections/secure-trusted/secure-trusted.stories.tsx` |
+| Patterns/Dynamic Sections/Solutions | Basic | `patterns-dynamic-sections-solutions--basic` | `patterns-dynamic-sections-solutions--docs` | `src/components/organisms/dynamic-sections/solutions/solutions.stories.tsx` |
+| Patterns/Dynamic Sections/Table | Checklist | `patterns-dynamic-sections-table--checklist` | `patterns-dynamic-sections-table--docs` | `src/components/organisms/dynamic-sections/table/table.stories.tsx` |
+| Patterns/Dynamic Sections/Table | Comparing Plans | `patterns-dynamic-sections-table--comparing-plans` | `patterns-dynamic-sections-table--docs` | `src/components/organisms/dynamic-sections/table/table.stories.tsx` |
+| Patterns/Landing/BaseLandingFooter | Basic | `patterns-landing-baselandingfooter--basic` | `-` | `src/components/organisms/landing/base-landing-footer/base-landing-footer.stories.tsx` |
+| Patterns/Landing/BaseLandingHeader | Basic | `patterns-landing-baselandingheader--basic` | `patterns-landing-baselandingheader--docs` | `src/components/organisms/landing/base-landing-header/base-landing-header.stories.tsx` |
+| Patterns/Landing/BaseLandingSearch | Basic | `patterns-landing-baselandingsearch--basic` | `patterns-landing-baselandingsearch--docs` | `src/components/organisms/landing/base-landing-search/base-landing-search.stories.tsx` |
+| Patterns/Landing/CtaButton | Basic | `patterns-landing-ctabutton--basic` | `patterns-landing-ctabutton--docs` | `src/components/organisms/landing/cta-button/cta-button.stories.tsx` |
+| Patterns/Landing/FeatureBlock | Basic | `patterns-landing-featureblock--basic` | `patterns-landing-featureblock--docs` | `src/components/organisms/landing/feature-block/feature-block.stories.tsx` |
+| Patterns/Landing/Features | Basic | `patterns-landing-features--basic` | `patterns-landing-features--docs` | `src/components/organisms/landing/features/features.stories.tsx` |
+| Patterns/Landing/PaperButton | Basic | `patterns-landing-paperbutton--basic` | `patterns-landing-paperbutton--docs` | `src/components/organisms/landing/paper-button/paper-button.stories.tsx` |
+| Patterns/Landing/SectionWithTabs | Basic | `patterns-landing-sectionwithtabs--basic` | `patterns-landing-sectionwithtabs--docs` | `src/components/organisms/landing/section-with-tabs/section-with-tabs.stories.tsx` |
+| Patterns/Landing/SolutionsBlock | Basic | `patterns-landing-solutionsblock--basic` | `patterns-landing-solutionsblock--docs` | `src/components/organisms/landing/solutions-block/solutions-block.stories.tsx` |
+| Patterns/Landing/SolutionsSection | Basic | `patterns-landing-solutionssection--basic` | `patterns-landing-solutionssection--docs` | `src/components/organisms/landing/solutions-section/solutions-section.stories.tsx` |
+| Patterns/Landing/UploadArea | Basic | `patterns-landing-uploadarea--basic` | `patterns-landing-uploadarea--docs` | `src/components/organisms/landing/upload-area/upload-area.stories.tsx` |
 | Components/Organisms/SubHeader | Basic | `components-organisms-subheader--basic` | `components-organisms-subheader--docs` | `src/components/organisms/sub-header/sub-header.stories.tsx` |
 | Foundations/Blurs & Sizes | Blurs And Sizes | `foundations-blurs-sizes--blurs-and-sizes` | `foundations-blurs-sizes--docs` | `src/foundations/blurs-and-sizes.stories.tsx` |
 | Foundations/Colors | Colors | `foundations-colors--colors` | `foundations-colors--docs` | `src/foundations/colors.stories.tsx` |
+| Foundations/Spacing & Motion | Spacing And Motion | `foundations-spacing-motion--spacing-and-motion` | `foundations-spacing-motion--docs` | `src/foundations/spacing-and-motion.stories.tsx` |
 | Foundations/Radiuses | Radiuses | `foundations-radiuses--radiuses` | `foundations-radiuses--docs` | `src/foundations/radiuses.stories.tsx` |
 | Foundations/Shadows | Shadows | `foundations-shadows--shadows` | `foundations-shadows--docs` | `src/foundations/shadows.stories.tsx` |
 | Foundations/Typography | Typography | `foundations-typography--typography` | `foundations-typography--docs` | `src/foundations/typography.stories.tsx` |
-| Icons/All Icons | All Icons | `icons-all-icons--all-icons` | `-` | `src/icons/icons.stories.tsx` |
+| Foundations/Icons | All Icons | `foundations-icons--all-icons` | `-` | `src/icons/icons.stories.tsx` |
 
 ## Components
 
@@ -195,29 +198,29 @@ When stories change, the live list is `http://localhost:6006/index.json` for the
 | `src/components/organisms/cards/cards-section` | 3 | 1 | Components/Organisms/Cards/Cards Section |
 | `src/components/organisms/cards/document-card` | 9 | 1 | Components/Organisms/Cards/DocumentCard |
 | `src/components/organisms/cards/template-card` | 3 | 1 | Components/Organisms/Cards/TemplateCard |
-| `src/components/organisms/dynamic-sections/banner-cards` | 6 | 1 | Components/Organisms/Dynamic Sections/BannerCards |
-| `src/components/organisms/dynamic-sections/comparison` | 6 | 1 | Components/Organisms/Dynamic Sections/Comparison |
-| `src/components/organisms/dynamic-sections/cta` | 5 | 2 | Components/Organisms/Dynamic Sections/Cta |
-| `src/components/organisms/dynamic-sections/custom-html` | 3 | 1 | Components/Organisms/Dynamic Sections/CustomHtml |
-| `src/components/organisms/dynamic-sections/faq` | 3 | 2 | Components/Organisms/Dynamic Sections/Faq |
-| `src/components/organisms/dynamic-sections/features` | 3 | 1 | Components/Organisms/Dynamic Sections/Features |
-| `src/components/organisms/dynamic-sections/hero` | 24 | 1 | Components/Organisms/Dynamic Sections/Hero |
-| `src/components/organisms/dynamic-sections/how-it-works` | 12 | 1 | Components/Organisms/Dynamic Sections/HowItWorks |
-| `src/components/organisms/dynamic-sections/promo` | 3 | 1 | Components/Organisms/Dynamic Sections/Promo |
-| `src/components/organisms/dynamic-sections/secure-trusted` | 8 | 1 | Components/Organisms/Dynamic Sections/SecureTrusted |
-| `src/components/organisms/dynamic-sections/solutions` | 3 | 1 | Components/Organisms/Dynamic Sections/Solutions |
-| `src/components/organisms/dynamic-sections/table` | 8 | 2 | Components/Organisms/Dynamic Sections/Table |
-| `src/components/organisms/landing/base-landing-footer` | 8 | 1 | Components/Organisms/Landing/BaseLandingFooter |
-| `src/components/organisms/landing/base-landing-header` | 10 | 1 | Components/Organisms/Landing/BaseLandingHeader |
-| `src/components/organisms/landing/base-landing-search` | 7 | 1 | Components/Organisms/Landing/BaseLandingSearch |
-| `src/components/organisms/landing/cta-button` | 3 | 1 | Components/Organisms/Landing/CtaButton |
-| `src/components/organisms/landing/feature-block` | 3 | 1 | Components/Organisms/Landing/FeatureBlock |
-| `src/components/organisms/landing/features` | 3 | 1 | Components/Organisms/Landing/Features |
-| `src/components/organisms/landing/paper-button` | 3 | 1 | Components/Organisms/Landing/PaperButton |
-| `src/components/organisms/landing/section-with-tabs` | 6 | 1 | Components/Organisms/Landing/SectionWithTabs |
-| `src/components/organisms/landing/solutions-block` | 3 | 1 | Components/Organisms/Landing/SolutionsBlock |
-| `src/components/organisms/landing/solutions-section` | 3 | 1 | Components/Organisms/Landing/SolutionsSection |
-| `src/components/organisms/landing/upload-area` | 3 | 1 | Components/Organisms/Landing/UploadArea |
+| `src/components/organisms/dynamic-sections/banner-cards` | 6 | 1 | Patterns/Dynamic Sections/BannerCards |
+| `src/components/organisms/dynamic-sections/comparison` | 6 | 1 | Patterns/Dynamic Sections/Comparison |
+| `src/components/organisms/dynamic-sections/cta` | 5 | 2 | Patterns/Dynamic Sections/Cta |
+| `src/components/organisms/dynamic-sections/custom-html` | 3 | 1 | Patterns/Dynamic Sections/CustomHtml |
+| `src/components/organisms/dynamic-sections/faq` | 3 | 2 | Patterns/Dynamic Sections/Faq |
+| `src/components/organisms/dynamic-sections/features` | 3 | 1 | Patterns/Dynamic Sections/Features |
+| `src/components/organisms/dynamic-sections/hero` | 24 | 1 | Patterns/Dynamic Sections/Hero |
+| `src/components/organisms/dynamic-sections/how-it-works` | 12 | 1 | Patterns/Dynamic Sections/HowItWorks |
+| `src/components/organisms/dynamic-sections/promo` | 3 | 1 | Patterns/Dynamic Sections/Promo |
+| `src/components/organisms/dynamic-sections/secure-trusted` | 8 | 1 | Patterns/Dynamic Sections/SecureTrusted |
+| `src/components/organisms/dynamic-sections/solutions` | 3 | 1 | Patterns/Dynamic Sections/Solutions |
+| `src/components/organisms/dynamic-sections/table` | 8 | 2 | Patterns/Dynamic Sections/Table |
+| `src/components/organisms/landing/base-landing-footer` | 8 | 1 | Patterns/Landing/BaseLandingFooter |
+| `src/components/organisms/landing/base-landing-header` | 10 | 1 | Patterns/Landing/BaseLandingHeader |
+| `src/components/organisms/landing/base-landing-search` | 7 | 1 | Patterns/Landing/BaseLandingSearch |
+| `src/components/organisms/landing/cta-button` | 3 | 1 | Patterns/Landing/CtaButton |
+| `src/components/organisms/landing/feature-block` | 3 | 1 | Patterns/Landing/FeatureBlock |
+| `src/components/organisms/landing/features` | 3 | 1 | Patterns/Landing/Features |
+| `src/components/organisms/landing/paper-button` | 3 | 1 | Patterns/Landing/PaperButton |
+| `src/components/organisms/landing/section-with-tabs` | 6 | 1 | Patterns/Landing/SectionWithTabs |
+| `src/components/organisms/landing/solutions-block` | 3 | 1 | Patterns/Landing/SolutionsBlock |
+| `src/components/organisms/landing/solutions-section` | 3 | 1 | Patterns/Landing/SolutionsSection |
+| `src/components/organisms/landing/upload-area` | 3 | 1 | Patterns/Landing/UploadArea |
 | `src/components/organisms/sub-header` | 4 | 1 | Components/Organisms/SubHeader |
 
 ## Icons
@@ -229,20 +232,23 @@ The exported icons are rendered on one page by the story `icons-all-icons--all-i
 
 ## Theme files
 
-All in `src/styles/theme`, listed in the order `src/styles/theme/index.css` imports them.
+All in `src/styles/theme`, listed in the order `src/styles/theme/index.css` imports them. Semantic color aliases live in `semantic.css`; spacing and motion tokens live in `spacing.css` and `motion.css`.
 Token variables are the distinct variable names declared in `@theme` or `:root` blocks.
 
 | File | Token variables | `@utility` | `@custom-variant` | Plain classes |
 | --- | --- | --- | --- | --- |
 | `blurs.css` | 7 | 0 | 0 | 0 |
 | `colors.css` | 218 | 0 | 0 | 0 |
+| `semantic.css` | 40 | 0 | 0 | 0 |
 | `containers.css` | 0 | 0 | 0 | 12 |
 | `fonts.css` | 40 | 21 | 0 | 0 |
 | `radiuses.css` | 10 | 0 | 0 | 0 |
 | `shadows.css` | 13 | 0 | 0 | 0 |
 | `sizes.css` | 3 | 0 | 0 | 16 |
+| `spacing.css` | 32 | 0 | 0 | 0 |
 | `breakpoints.css` | 0 | 0 | 12 | 0 |
 | `animations.css` | 0 | 2 | 0 | 1 |
+| `motion.css` | 12 | 0 | 0 | 0 |
 
 - `colors.css` declares 220 values for 218 names. Declared twice: `--color-roles-dune-alabaster-1`, `--color-roles-dune-alabaster-2`.
 - `fonts.css` also sets 81 helper variables inside its `@utility` rules. They are not tokens.

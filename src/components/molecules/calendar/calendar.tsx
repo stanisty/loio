@@ -67,7 +67,7 @@ export const Calendar = (props: Props) => {
           'relative border border-grey-500 rounded-md',
           defaultClassNames.dropdown_root
         ),
-        dropdown: cn('absolute bg-popover inset-0 opacity-0', defaultClassNames.dropdown),
+        dropdown: cn('absolute bg-surface-overlay inset-0 opacity-0', defaultClassNames.dropdown),
         caption_label: cn(
           'select-none font-medium',
           captionLayout === 'label'
@@ -80,20 +80,20 @@ export const Calendar = (props: Props) => {
         weekday: cn('text-dark-300 rounded-md flex-1 font-normal text-xs select-none', defaultClassNames.weekday),
         week: cn('flex w-full mt-2', defaultClassNames.week),
         week_number_header: cn('select-none w-(--cell-size)', defaultClassNames.week_number_header),
-        week_number: cn('text-[0.8rem] select-none text-muted-foreground', defaultClassNames.week_number),
+        week_number: cn('text-[0.8rem] select-none text-content-secondary', defaultClassNames.week_number),
         day: cn(
           'size-8 relative flex justify-center items-center text-center [&:first-child[data-selected=true]_button]:rounded-l-md [&:last-child[data-selected=true]_button]:rounded-r-md group/day aspect-square select-none',
           defaultClassNames.day
         ),
-        range_start: cn('rounded-l-md bg-accent', defaultClassNames.range_start),
+        range_start: cn('rounded-l-md bg-action-secondary', defaultClassNames.range_start),
         range_middle: cn('rounded-none', defaultClassNames.range_middle),
-        range_end: cn('rounded-r-md bg-accent', defaultClassNames.range_end),
+        range_end: cn('rounded-r-md bg-action-secondary', defaultClassNames.range_end),
         today: cn(
-          'bg-accent text-accent-foreground rounded-md data-[selected=true]:rounded-none ring-offset-0',
+          'bg-action-secondary text-content-primary rounded-md data-[selected=true]:rounded-none ring-offset-0',
           defaultClassNames.today
         ),
-        outside: cn('text-muted-foreground aria-selected:text-muted-foreground', defaultClassNames.outside),
-        disabled: cn('text-muted-foreground opacity-50', defaultClassNames.disabled),
+        outside: cn('text-content-secondary aria-selected:text-content-secondary', defaultClassNames.outside),
+        disabled: cn('text-content-secondary opacity-50', defaultClassNames.disabled),
         hidden: cn('invisible', defaultClassNames.hidden),
         ...classNames,
       }}

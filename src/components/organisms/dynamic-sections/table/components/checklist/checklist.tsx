@@ -29,9 +29,9 @@ const RowIcon = ({ icon }: { icon: ChecklistRow['icon'] }) => (
     )}
   >
     {icon === 'check' ? (
-      <BaseCheckIcon className="size-2 stroke-current stroke-[1.4] text-white [stroke-linejoin:round]" />
+      <BaseCheckIcon className="size-2 stroke-current stroke-[1.4] text-content-inverse [stroke-linejoin:round]" />
     ) : (
-      <BaseCloseIcon className="size-2 stroke-current stroke-[1.9] text-white [stroke-linejoin:round]" />
+      <BaseCloseIcon className="size-2 stroke-current stroke-[1.9] text-content-inverse [stroke-linejoin:round]" />
     )}
   </div>
 );

@@ -55,25 +55,24 @@ export const Grid = (props: OmittedProps) => {
   return (
     <li
       className={cn(
-        'min-w-50',
+        'relative min-w-50',
         !uploading && 'cursor-pointer',
         !uploading && !processingLabel && 'group',
-        processingLabel && 'relative',
         wrapperClassName
       )}
-      onClick={onClick}
     >
-      {processingLabel && (
+      {(processingLabel || onClick) && (
         <button
           type="button"
-          aria-label={`${document.name}, ${processingLabel.toLowerCase()}`}
-          className="focus-visible:ring-ring absolute inset-0 z-3 cursor-pointer rounded-md outline-none focus-visible:ring-[3px]"
+          aria-label={processingLabel ? `${document.name}, ${processingLabel.toLowerCase()}` : document.name}
+          onClick={() => onClick?.()}
+          className="focus-visible:ring-focus-ring absolute inset-0 z-3 cursor-pointer rounded-md outline-none focus-visible:ring-[3px]"
         />
       )}
       <div className="bg-alabaster-100 group-hover:bg-alabaster-200 relative flex h-34 flex-col items-center overflow-hidden rounded-md p-2 transition-[background-color]">
         <div
           className={cn(
-            'relative z-1 flex w-full justify-between gap-1 opacity-0 transition-opacity duration-300 group-hover:opacity-100',
+            'relative z-1 flex w-full justify-between gap-1 opacity-0 transition-opacity duration-(--duration-slow) group-hover:opacity-100',
             isOpened && 'opacity-100',
             processingLabel && 'hidden'
           )}
@@ -129,20 +128,20 @@ export const Grid = (props: OmittedProps) => {
         <div className="absolute top-4 bottom-0 m-auto w-full px-2">
           <div
             className={cn(
-              'bg-white-200 rounded-t-xs-2 absolute inset-x-8 h-2 transition-transform duration-300 group-hover:translate-y-6',
+              'bg-white-200 rounded-t-xs-2 absolute inset-x-8 h-2 transition-transform duration-(--duration-slow) group-hover:translate-y-6',
               isOpened && 'translate-y-6'
             )}
           />
           <div
             className={cn(
-              'bg-white-100 rounded-t-xs-2 absolute inset-x-6 h-2 transition-transform duration-300 group-hover:translate-y-7',
+              'bg-white-100 rounded-t-xs-2 absolute inset-x-6 h-2 transition-transform duration-(--duration-slow) group-hover:translate-y-7',
               isOpened && 'translate-y-7'
             )}
           />
           {!uploading ? (
             <div
               className={cn(
-                'rounded-xs-2 absolute inset-x-4 z-0 h-34 bg-white transition-transform duration-300 group-hover:translate-y-8',
+                'rounded-xs-2 absolute inset-x-4 z-0 h-34 bg-surface-default transition-transform duration-(--duration-slow) group-hover:translate-y-8',
                 isOpened && 'translate-y-8'
               )}
             >
@@ -156,7 +155,7 @@ export const Grid = (props: OmittedProps) => {
           ) : (
             <div
               className={cn(
-                'rounded-xs-2 absolute inset-x-4 z-0 flex h-34 items-center justify-center gap-1 bg-white transition-transform duration-300 group-hover:translate-y-8',
+                'rounded-xs-2 absolute inset-x-4 z-0 flex h-34 items-center justify-center gap-1 bg-surface-default transition-transform duration-(--duration-slow) group-hover:translate-y-8',
                 isOpened && 'translate-y-8'
               )}
             >
@@ -168,7 +167,7 @@ export const Grid = (props: OmittedProps) => {
 
         {processingLabel && (
           <div className="bg-black-80 rounded-2lg absolute inset-0 z-2 flex items-center justify-center">
-            <span className="border-grey-600 rounded-xs-2 text-1.5xs text-dark-600 font-regular flex flex-col items-center gap-1 border bg-white p-[7px] leading-3">
+            <span className="border-grey-600 rounded-xs-2 text-1.5xs text-dark-600 font-regular flex flex-col items-center gap-1 border bg-surface-default p-[7px] leading-3">
               <LoaderFeathersIcon className="text-dark-800 size-4 animate-[spin_1s_steps(8)_infinite]" />
               {processingLabel}
             </span>

@@ -14,8 +14,9 @@ const dropdownMenuTriggerVariants = tv({
   slots: {
     root: [
       'inline-flex items-center justify-center gap-1.5 h-9 py-2 px-4',
-      'text-sm font-medium whitespace-nowrap rounded-md transition-all outline-none shadow-xs cursor-pointer',
-      'disabled:pointer-events-none',
+      'text-sm font-medium whitespace-nowrap rounded-md transition-[color,background-color,box-shadow] duration-(--duration-normal) ease-standard outline-none shadow-xs cursor-pointer',
+      'focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset',
+      'disabled:cursor-not-allowed disabled:opacity-50',
       'max-md:size-6 max-md:text-xs',
     ],
     icon: ['size-4'],
@@ -30,15 +31,15 @@ const dropdownMenuTriggerVariants = tv({
       },
       dark: {
         root: [
-          'bg-dark-700 text-white hover:bg-dark-600 data-[state=open]:bg-dark-600 disabled:bg-dark-0 disabled:hover:bg-dark-0',
+          'bg-dark-700 text-content-inverse hover:bg-dark-600 data-[state=open]:bg-dark-600 disabled:bg-dark-0 disabled:hover:bg-dark-0',
         ],
-        icon: ['text-white fill-white'],
+        icon: ['text-content-inverse fill-white'],
       },
       black: {
         root: [
-          'bg-dark-800 text-white hover:bg-dark-700 data-[state=open]:bg-dark-700 disabled:bg-dark-0 disabled:hover:bg-dark-0',
+          'bg-dark-800 text-content-inverse hover:bg-dark-700 data-[state=open]:bg-dark-700 disabled:bg-dark-0 disabled:hover:bg-dark-0',
         ],
-        icon: ['text-white fill-white'],
+        icon: ['text-content-inverse fill-white'],
       },
     },
   },

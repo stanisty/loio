@@ -4,7 +4,7 @@ import { EditContentIcon, SignLineIcon, SparklesIcon } from '@/icons';
 import { SectionWithTabs } from './section-with-tabs';
 
 const meta: Meta<typeof SectionWithTabs> = {
-  title: 'Components/Organisms/Landing/SectionWithTabs',
+  title: 'Patterns/Landing/SectionWithTabs',
   component: SectionWithTabs,
   tags: ['autodocs'],
   argTypes: {

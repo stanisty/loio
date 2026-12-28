@@ -14,7 +14,7 @@ export const RtbQuote = ({ press, quote, publicationLink, className }: Props) =>
     target="_blank"
     rel="noopener noreferrer"
     className={cn(
-      'rounded-2lg bg-paper-100 flex h-full cursor-pointer flex-col px-5 pt-6 pb-1 transition-all hover:rounded-[20px] hover:bg-paper-200 active:rounded-[20px] active:bg-paper-200 active:opacity-85 max-md:px-6',
+      'rounded-2lg bg-paper-100 flex h-full cursor-pointer flex-col px-5 pt-6 pb-1 transition-[border-radius,background-color,opacity] duration-(--duration-slow) ease-standard hover:rounded-[20px] hover:bg-paper-200 active:rounded-[20px] active:bg-paper-200 active:opacity-85 max-md:px-6',
       className
     )}
   >

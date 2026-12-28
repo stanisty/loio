@@ -12,7 +12,7 @@ const badgeVariants = cva(
     variants: {
       variant: {
         signed: 'bg-signed-bg text-signed-text border-transparent py-0.5',
-        'in-progress': 'border-transparent bg-in-progress-bg text-in-progress py-0.5',
+        'in-progress': 'border-transparent bg-in-progress-bg text-in-progress-text py-0.5',
         waiting: 'bg-waiting-bg text-waiting-text border-transparent py-0.5',
         'waiting-for-you': 'bg-waiting-for-you-bg text-waiting-for-you-text border-transparent py-0.5',
         expired: 'border-transparent bg-expired-bg text-expired-text py-0.5',
@@ -20,7 +20,7 @@ const badgeVariants = cva(
         declined: 'border-transparent bg-declined-bg text-declined-text  py-0.5',
         filled: 'border-transparent bg-filled-bg text-filled-text py-0.5',
         'self-signed': 'border-self-signed-border bg-background text-self-signed-text py-0.5',
-        orange: 'border-transparent bg-supper-orange-100 text-white rounded-full text-2xs font-medium uppercase',
+        orange: 'border-transparent bg-supper-orange-100 text-content-inverse rounded-full text-2xs font-medium uppercase',
       },
       rounding: {
         default: 'rounded-xs-2',

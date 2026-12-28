@@ -16,8 +16,9 @@ export const InputOTPSlot = (props: Props) => {
       data-slot="input-otp-slot"
       data-active={isActive}
       className={cn(
-        'data-[active=true]:border-grey-600 border-grey-600 relative flex h-9 w-9 items-center justify-center border-y border-r text-sm transition-all outline-none first:rounded-l-md first:border-l last:rounded-r-md',
-        'data-[active=true]:ring-[3px] data-[active=true]:ring-ring data-[active=true]:ring-offset-1 data-[active=true]:ring-offset-background data-[active=true]:z-10',
+        'data-[active=true]:border-grey-600 border-grey-600 relative flex h-9 w-9 items-center justify-center border-y border-r text-sm transition-[border-color,box-shadow] duration-(--duration-normal) ease-standard outline-none first:rounded-l-md first:border-l last:rounded-r-md',
+        'data-[active=true]:ring-[3px] data-[active=true]:ring-focus-ring data-[active=true]:ring-offset-1 data-[active=true]:ring-offset-focus-ring-offset data-[active=true]:z-10',
+        'focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset',
         'data-[active=true]:aria-invalid:border-system-error data-[active=true]:aria-invalid:ring-system-error aria-invalid:border-system-error',
         className
       )}

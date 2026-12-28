@@ -56,7 +56,7 @@ const ListItem = ({ title, children, href, ...props }: ComponentPropsWithoutRef<
       <NavigationMenuLink asChild>
         <a href={href}>
           <div className="text-sm leading-none font-medium">{title}</div>
-          <p className="text-muted-foreground line-clamp-2 text-sm leading-snug">{children}</p>
+          <p className="text-content-secondary line-clamp-2 text-sm leading-snug">{children}</p>
         </a>
       </NavigationMenuLink>
     </li>
@@ -74,11 +74,11 @@ export const Basic: StoryObj = {
               <li className="row-span-3">
                 <NavigationMenuLink asChild>
                   <a
-                    className="from-muted/50 to-muted flex h-full w-full flex-col justify-end rounded-md bg-linear-to-b p-6 no-underline outline-hidden select-none focus:shadow-md"
+                    className="from-surface-muted/50 to-surface-muted flex h-full w-full flex-col justify-end rounded-md bg-linear-to-b p-6 no-underline outline-hidden select-none focus:shadow-md focus-visible:ring-[3px] focus-visible:ring-focus-ring"
                     href="/"
                   >
                     <div className="mt-4 mb-2 text-lg font-medium">shadcn/ui</div>
-                    <p className="text-muted-foreground text-sm leading-tight">
+                    <p className="text-content-secondary text-sm leading-tight">
                       Beautifully designed components built with Tailwind CSS.
                     </p>
                   </a>
@@ -112,7 +112,7 @@ export const Basic: StoryObj = {
           <NavigationMenuLink
             asChild
             className={
-              'group inline-flex h-9 w-max items-center justify-center rounded-md bg-background px-4 py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=open]:hover:bg-accent data-[state=open]:text-accent-foreground data-[state=open]:focus:bg-accent data-[state=open]:bg-accent/50 focus-visible:ring-ring/50 outline-none transition-[color,box-shadow] focus-visible:ring-[3px] focus-visible:outline-1'
+              'group inline-flex h-9 w-max items-center justify-center rounded-md bg-background px-4 py-2 text-sm font-medium hover:bg-action-secondary hover:text-content-primary focus:bg-action-secondary focus:text-content-primary disabled:cursor-not-allowed disabled:opacity-50 data-[state=open]:hover:bg-action-secondary data-[state=open]:text-content-primary data-[state=open]:focus:bg-action-secondary data-[state=open]:bg-action-secondary/50 focus-visible:ring-focus-ring/50 outline-none transition-[color,box-shadow] focus-visible:ring-[3px] focus-visible:outline-1'
             }
           >
             <a href="/docs">Docs</a>
@@ -126,19 +126,19 @@ export const Basic: StoryObj = {
                 <NavigationMenuLink asChild>
                   <a href="#">
                     <div className="font-medium">Components</div>
-                    <div className="text-muted-foreground">Browse all components in the library.</div>
+                    <div className="text-content-secondary">Browse all components in the library.</div>
                   </a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
                   <a href="#">
                     <div className="font-medium">Documentation</div>
-                    <div className="text-muted-foreground">Learn how to use the library.</div>
+                    <div className="text-content-secondary">Learn how to use the library.</div>
                   </a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
                   <a href="#">
                     <div className="font-medium">Blog</div>
-                    <div className="text-muted-foreground">Read our latest blog posts.</div>
+                    <div className="text-content-secondary">Read our latest blog posts.</div>
                   </a>
                 </NavigationMenuLink>
               </li>

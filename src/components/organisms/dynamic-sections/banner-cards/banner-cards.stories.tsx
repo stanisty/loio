@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { BannerCards } from './banner-cards';
 
 const meta: Meta<typeof BannerCards> = {
-  title: 'Components/Organisms/Dynamic Sections/BannerCards',
+  title: 'Patterns/Dynamic Sections/BannerCards',
   component: BannerCards,
   tags: ['autodocs'],
 };

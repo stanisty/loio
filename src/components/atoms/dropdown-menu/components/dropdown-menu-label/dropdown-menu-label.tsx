@@ -17,8 +17,8 @@ const dropdownMenuLabelVariants = tv({
   variants: {
     menuVariant: {
       default: ['text-dark-800'],
-      dark: ['text-white'],
-      black: ['text-white'],
+      dark: ['text-content-inverse'],
+      black: ['text-content-inverse'],
     },
   },
 });

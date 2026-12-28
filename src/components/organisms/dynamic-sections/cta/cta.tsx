@@ -75,7 +75,7 @@ export const Cta = ({
                 height={148}
                 src="/next-assets/landing/cta/offer-of-employment.png"
                 alt="Document"
-                className="absolute top-24.5 left-15.5 -rotate-10 rounded-md border border-[rgba(0,0,0,0.03)] max-md:top-47 max-md:-left-10 max-sm:hidden"
+                className="absolute top-24.5 left-15.5 -rotate-10 rounded-md border border-black-30 max-md:top-47 max-md:-left-10 max-sm:hidden"
                 unoptimized
               />
               <div className="flex items-center justify-center gap-10 max-md:flex-col max-md:gap-6">

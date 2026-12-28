@@ -12,14 +12,14 @@ const dialogContentVariants = cva(
     'fixed top-1/2 left-1/2 -translate-x-[50%] -translate-y-[50%]',
     'max-h-[calc(100dvh-2rem)] w-118.75 overflow-auto max-md:w-[calc(100vw-2rem)]',
     'p-6',
-    'rounded-2lg z-[500] grid gap-4 border shadow-lg duration-200',
+    'rounded-2lg z-[500] grid gap-4 border shadow-lg duration-(--duration-normal)',
   ],
   {
     variants: {
       animation: {
         fade: ['data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0'],
         scale: [
-          'data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 duration-300',
+          'data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 duration-(--duration-slow)',
           'data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95',
         ],
       },
@@ -92,7 +92,7 @@ export const DialogContent = (props: Props) => {
           <DialogPrimitive.Close
             data-slot="dialog-close"
             className={cn(
-              "ring-offset-background absolute top-4 right-4 flex size-7 cursor-pointer items-center justify-center rounded-md border border-transparent bg-white p-0 text-dark-400 transition-all outline-none hover:bg-grey-300 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-5",
+              "ring-offset-background absolute top-4 right-4 flex size-7 cursor-pointer items-center justify-center rounded-md border border-transparent bg-surface-default p-0 text-dark-400 transition-[background-color,color] duration-(--duration-normal) ease-standard outline-none hover:bg-grey-300 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-5",
               closeClassName
             )}
           >

@@ -13,7 +13,12 @@ type Props = {
 
 export const Trigger = ({ Wrapper, size, placeholder, onClick, value, inputRest }: Props) => {
   return (
-    <Wrapper asChild className={'absolute inset-0 outline-none'}>
+    <Wrapper
+      asChild
+      className={
+        'absolute inset-0 outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset rounded-md'
+      }
+    >
       <div className="absolute inset-0">
         <Input
           leftIcon={<SearchIcon />}

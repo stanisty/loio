@@ -21,7 +21,10 @@ export const DropdownFormField = ({ placeholder, required, dropdownOptions, cont
         const inputField = (
           <DropdownInput
             trigger={
-              <button className="w-full text-left focus-visible:outline-0">
+              <button
+                type="button"
+                className="w-full cursor-pointer text-left outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset rounded-md"
+              >
                 <FormControl>
                   <Input
                     type="text"

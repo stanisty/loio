@@ -47,7 +47,7 @@ export const SideBySideStepSlider = ({
           <div
             className={cn(
               'max-xs:[--slide-gap:0.75rem] flex gap-[var(--slide-gap)] [--slide-gap:2rem]',
-              dragOffset === 0 && 'transition-transform duration-300 ease-in-out'
+              dragOffset === 0 && 'transition-transform duration-(--duration-slow) ease-in-out'
             )}
             style={{ transform: `translateX(calc(-${activeIndex} * (100% + var(--slide-gap)) + ${dragOffset}px))` }}
           >
@@ -95,7 +95,7 @@ export const SideBySideStepSlider = ({
               aria-label={`Go to slide ${index + 1}`}
               onClick={() => setActiveIndex(index)}
               className={cn(
-                'h-1 rounded-full transition-all',
+                'h-1 rounded-full transition-[width,background-color] duration-(--duration-normal) ease-standard',
                 index === activeIndex ? 'bg-black-250 w-15' : 'bg-black-100 w-8'
               )}
             />

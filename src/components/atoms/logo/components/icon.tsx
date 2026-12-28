@@ -15,7 +15,7 @@ export const Icon = memo((props: Props) => {
       className={cn(
         'flex items-center justify-center',
         background ? 'bg-grass-green-100 size-7 rounded-md' : 'size-6',
-        inverted && !background ? 'text-white' : 'text-dark-800',
+        inverted && !background ? 'text-content-inverse' : 'text-dark-800',
         className
       )}
     >

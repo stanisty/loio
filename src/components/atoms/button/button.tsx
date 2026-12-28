@@ -176,6 +176,7 @@ export const Button = forwardRef<HTMLButtonElement, Props>((props, ref) => {
       className={cn(buttonVariants({ variant, size }), className)}
       disabled={disabled || loading}
       aria-disabled={disabled || loading}
+      aria-busy={loading || undefined}
       ref={ref}
       {...debouncedRest}
     >

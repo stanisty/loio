@@ -35,7 +35,9 @@ const FaqAccordionItem = ({ question, answer }: Pick<FaqItem, 'question' | 'answ
 
   return (
     <button
-      className="cursor-pointer not-first-of-type:pt-6 not-last-of-type:pb-6"
+      type="button"
+      aria-expanded={open}
+      className="cursor-pointer not-first-of-type:pt-6 not-last-of-type:pb-6 outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-focus-ring focus-visible:ring-offset-1 focus-visible:ring-offset-focus-ring-offset rounded-md"
       onClick={() => setOpen((prev) => !prev)}
     >
       <div className="flex items-center justify-between gap-10">
@@ -45,7 +47,7 @@ const FaqAccordionItem = ({ question, answer }: Pick<FaqItem, 'question' | 'answ
       </div>
       <div
         className={cn(
-          'grid transition-all duration-300 ease-in-out',
+          'grid transition-[grid-template-rows,opacity,margin] duration-(--duration-slow) ease-in-out',
           open ? 'mt-3 grid-rows-[1fr] opacity-100 [&>div]:pr-14 [&>div]:pb-1' : 'grid-rows-[0fr] opacity-0'
         )}
       >

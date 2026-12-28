@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { SecureTrusted } from './secure-trusted';
 
 const meta: Meta<typeof SecureTrusted> = {
-  title: 'Components/Organisms/Dynamic Sections/SecureTrusted',
+  title: 'Patterns/Dynamic Sections/SecureTrusted',
   component: SecureTrusted,
   tags: ['autodocs'],
   argTypes: {

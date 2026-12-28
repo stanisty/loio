@@ -20,7 +20,7 @@
     @apply bg-background text-foreground;
   }
   .tailwind > * {
-    @apply border-border font-main tracking-[-0.005rem] transition-[fill] duration-300 outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background;
+    @apply border-border font-main tracking-[-0.005rem] transition-[fill] duration-(--duration-slow) outline-none focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background;
     box-sizing: border-box;
   }
 
@@ -36,6 +36,287 @@
 
 .sb-show-main.sb-main-padded {
   padding: 0;
+}
+
+:root,
+html[data-theme='light'],
+body[data-theme='light'] {
+  --loio-portal-bg: #ffffff;
+  --loio-portal-fg: #0a0a0a;
+  --loio-portal-muted: #666666;
+  --loio-portal-card: #f4f4f5;
+  --loio-portal-border: #ebebeb;
+  --loio-portal-button: #ffffff;
+}
+
+html[data-theme='dark'],
+body[data-theme='dark'],
+body.dark {
+  --loio-portal-bg: #0a0a0b;
+  --loio-portal-fg: #f4f4f5;
+  --loio-portal-muted: #a1a1aa;
+  --loio-portal-card: #141416;
+  --loio-portal-border: #2a2a2e;
+  --loio-portal-button: #141416;
+  background: #0a0a0b;
+  color: #f4f4f5;
+}
+
+body[data-theme='dark'] .tailwind,
+body.dark.tailwind {
+  background: #0a0a0b;
+  color: #f4f4f5;
+}
+
+.loio-portal,
+.loio-foundations {
+  min-height: 100vh;
+  background: var(--loio-portal-bg);
+  color: var(--loio-portal-fg);
+  font-family: 'Inter', sans-serif;
+}
+
+.loio-portal {
+  padding: 48px 56px 32px;
+}
+
+.loio-portal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.loio-portal-header h1 {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.loio-portal-header p {
+  margin: 12px 0 0;
+  max-width: 560px;
+  color: var(--loio-portal-muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.loio-copy-button {
+  flex: 0 0 auto;
+  width: max-content;
+  border: 1px solid var(--loio-portal-border);
+  background: var(--loio-portal-button);
+  color: var(--loio-portal-fg);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.loio-intro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 24px;
+}
+
+.loio-intro-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+.loio-intro-card-preview {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: var(--loio-portal-card);
+  padding: 32px;
+}
+
+.loio-intro-card-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.loio-intro-card-caption {
+  margin: 4px 0 0;
+  color: var(--loio-portal-muted);
+  font-size: 13px;
+}
+
+.loio-swatch-row {
+  display: flex;
+  gap: 10px;
+}
+
+.loio-swatch {
+  width: 18px;
+  height: 88px;
+  border-radius: 999px;
+  border: 1px solid var(--loio-portal-border);
+}
+
+.loio-type-specimen {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.loio-intro-card [data-slot],
+.loio-intro-card [data-slot] * {
+  font-family: 'Geist', sans-serif;
+}
+
+.loio-type-specimen span {
+  font-family: 'Geist', sans-serif;
+  font-size: 84px;
+  line-height: 0.9;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.loio-type-specimen small {
+  color: var(--loio-portal-muted);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.loio-mini-form {
+  width: min(280px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.loio-mini-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.loio-portal-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 56px;
+  color: var(--loio-portal-muted);
+  font-size: 13px;
+}
+
+.loio-portal-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.loio-brand-hero,
+.loio-principle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.loio-brand-lockup,
+.loio-principle-card,
+.loio-brand-color {
+  border: 1px solid var(--loio-portal-border);
+  border-radius: 16px;
+  background: var(--loio-portal-card);
+  padding: 28px;
+}
+
+.loio-brand-lockup-inverse {
+  background: #0a0a0a;
+}
+
+.loio-brand-color {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.loio-brand-swatch {
+  width: 88px;
+  height: 88px;
+  border-radius: 16px;
+  background: #d8ef75;
+}
+
+.loio-brand-scale {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.loio-brand-scale span {
+  min-width: 48px;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  color: #0a0a0a;
+}
+
+.loio-principle-card h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.loio-principle-card p {
+  margin: 0;
+  color: var(--loio-portal-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.sbdocs-wrapper,
+.sbdocs-content {
+  font-family: 'Inter', sans-serif !important;
+}
+
+.docs-story {
+  font-family: 'Geist', sans-serif !important;
+}
+
+@media (max-width: 800px) {
+  .loio-portal {
+    padding: 28px 20px;
+  }
+
+  .loio-intro-grid,
+  .loio-brand-hero,
+  .loio-principle-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/Inter[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/Inter-Italic[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
 }
 
 @font-face {

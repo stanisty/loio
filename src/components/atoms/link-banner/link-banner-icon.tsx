@@ -14,7 +14,7 @@ export const LinkBannerIcon = ({ className }: { className?: string }) => (
       height="122.192"
       rx="37.4358"
       transform="rotate(50 135.644 47.154)"
-      stroke="#CCE6FF"
+      stroke="var(--color-blue-100)"
       strokeWidth="19.7695"
     />
     <rect
@@ -24,7 +24,7 @@ export const LinkBannerIcon = ({ className }: { className?: string }) => (
       height="122.192"
       rx="37.4358"
       transform="rotate(50 110.061 16.9461)"
-      stroke="#CCE6FF"
+      stroke="var(--color-blue-100)"
       strokeWidth="19.7695"
     />
   </svg>

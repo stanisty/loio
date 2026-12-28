@@ -2,7 +2,7 @@ import { UploadArea } from './upload-area';
 import { type Meta, type StoryObj } from '@storybook/react-vite';
 
 const meta: Meta<typeof UploadArea> = {
-  title: 'Components/Organisms/Landing/UploadArea',
+  title: 'Patterns/Landing/UploadArea',
   component: UploadArea,
   tags: ['autodocs'],
 };

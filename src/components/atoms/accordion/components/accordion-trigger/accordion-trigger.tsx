@@ -20,7 +20,7 @@ export const AccordionTrigger = (props: Props) => {
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(
-          'group/accordion-trigger focus-visible:border-ring focus-visible:ring-ring/50 flex flex-1 items-start justify-between gap-4 rounded-md py-4 text-left transition-all outline-none focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50',
+          'group/accordion-trigger cursor-pointer hover:bg-surface-subtle focus-visible:border-focus-ring focus-visible:ring-focus-ring/50 flex flex-1 items-start justify-between gap-4 rounded-md py-4 text-left transition-[color,background-color,box-shadow] duration-(--duration-normal) ease-standard outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50',
           !iconConfig && '[&[data-state=open]>svg]:rotate-180',
           'text-sm font-medium',
           className
@@ -34,7 +34,7 @@ export const AccordionTrigger = (props: Props) => {
             <span
               data-slot="accordion-trigger-icon-opened"
               className={cn(
-                'absolute inset-0 inline-flex items-center justify-center transition-all duration-200',
+                'absolute inset-0 inline-flex items-center justify-center transition-[color,opacity,transform] duration-(--duration-normal) ease-standard',
                 iconConfig.behavior === 'fade'
                   ? 'scale-95 opacity-0 group-data-[state=open]/accordion-trigger:scale-100 group-data-[state=open]/accordion-trigger:opacity-100'
                   : 'rotate-90 opacity-0 group-data-[state=open]/accordion-trigger:rotate-0 group-data-[state=open]/accordion-trigger:opacity-100',
@@ -46,7 +46,7 @@ export const AccordionTrigger = (props: Props) => {
             <span
               data-slot="accordion-trigger-icon-closed"
               className={cn(
-                'absolute inset-0 inline-flex items-center justify-center transition-all duration-200',
+                'absolute inset-0 inline-flex items-center justify-center transition-[color,opacity,transform] duration-(--duration-normal) ease-standard',
                 iconConfig.behavior === 'fade'
                   ? 'scale-100 opacity-100 group-data-[state=open]/accordion-trigger:scale-95 group-data-[state=open]/accordion-trigger:opacity-0'
                   : 'rotate-0 opacity-100 group-data-[state=open]/accordion-trigger:-rotate-90 group-data-[state=open]/accordion-trigger:opacity-0',
@@ -60,7 +60,7 @@ export const AccordionTrigger = (props: Props) => {
           <ChevronMIcon
             data-slot="accordion-trigger-icon"
             className={cn(
-              'text-dark-400 pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200',
+              'text-dark-400 pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-(--duration-normal)',
               iconClassName
             )}
           />

@@ -32,7 +32,7 @@ export const BannerCard = ({ title, description, size, color = 'paper', href, cl
     <Link
       href={href}
       className={cn(
-        'rounded-2lg flex cursor-pointer flex-col items-start gap-10 text-left transition-all hover:rounded-[20px] active:rounded-[20px] active:opacity-85',
+        'rounded-2lg flex cursor-pointer flex-col items-start gap-10 text-left transition-[border-radius,background-color,opacity] duration-(--duration-slow) ease-standard hover:rounded-[20px] active:rounded-[20px] active:opacity-85',
         {
           'w-94 px-6 pt-10 pb-6 max-md:w-full': size === 'big',
           'max-xs:h-78 h-100 w-69 p-6 max-md:h-80 max-md:w-full max-sm:h-auto': size === 'medium',

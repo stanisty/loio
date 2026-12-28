@@ -5,7 +5,7 @@ import { Cta } from './cta';
 import { CtaBanner } from './cta-banner';
 
 const meta: Meta<typeof Cta> = {
-  title: 'Components/Organisms/Dynamic Sections/Cta',
+  title: 'Patterns/Dynamic Sections/Cta',
   component: Cta,
   tags: ['autodocs'],
   argTypes: {

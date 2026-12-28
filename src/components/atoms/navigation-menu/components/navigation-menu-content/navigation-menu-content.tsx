@@ -20,8 +20,8 @@ export const NavigationMenuContent = (props: ComponentProps<typeof NavigationMen
         'group-data-[viewport=false]/navigation-menu:top-full group-data-[viewport=false]/navigation-menu:mt-1.5',
         'group-data-[viewport=false]/navigation-menu:overflow-hidden group-data-[viewport=false]/navigation-menu:rounded-md',
         'group-data-[viewport=false]/navigation-menu:border group-data-[viewport=false]/navigation-menu:border-grey-800 group-data-[viewport=false]/navigation-menu:shadow-md shadow-md',
-        'group-data-[viewport=false]/navigation-menu:duration-200 **:data-[slot=navigation-menu-link]:focus:ring-0',
-        '**:data-[slot=navigation-menu-link]:focus:outline-none',
+        'group-data-[viewport=false]/navigation-menu:duration-(--duration-normal) **:data-[slot=navigation-menu-link]:focus-visible:ring-[3px]',
+        '**:data-[slot=navigation-menu-link]:focus-visible:ring-focus-ring',
         className
       )}
       {...rest}

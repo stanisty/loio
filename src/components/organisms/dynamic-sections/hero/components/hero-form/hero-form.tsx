@@ -82,9 +82,9 @@ export const HeroForm = ({ type, buttonText, fields, onSubmit }: Props) => {
                     invalid={fieldState.invalid || !!formState.errors.generalError?.message}
                     className={cn('font-regular px-4 py-3 text-base', {
                       'h-12': type === 'long',
-                      'bg-grey-300 h-13 border-transparent px-3 py-3.5 focus:bg-white max-md:h-12 max-md:py-3':
+                      'bg-grey-300 h-13 border-transparent px-3 py-3.5 focus:bg-surface-default max-md:h-12 max-md:py-3':
                         type === 'short',
-                      'bg-white': type === 'short' && field.value,
+                      'bg-surface-default': type === 'short' && field.value,
                     })}
                     size="lg"
                   />

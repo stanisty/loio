@@ -102,7 +102,7 @@ export const BaseLandingSearch = (props: Props) => {
               autoFocus
               onChange={handleChange}
               value={value}
-              className="border-none ring-transparent focus-visible:ring-transparent px-10 font-regular"
+              className="border-none px-10 font-regular"
               rightIcon={
                 <Button variant="ghost" size="icon-sm" onClick={handleClear}>
                   <BaseCloseIcon className="size-4" />
@@ -147,7 +147,7 @@ export const BaseLandingSearch = (props: Props) => {
               onKeyDown={onKeyDown}
               value={value}
               className={cn(
-                'border-none ring-transparent focus-visible:ring-transparent px-10 focus-visible:ring-0 focus-visible:ring-offset-0 font-regular',
+                'border-none px-10 font-regular',
                 contentInputClassName
               )}
               rightIcon={

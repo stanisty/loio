@@ -8,7 +8,7 @@ import { ComposedDropdown, type ComposedDropdownContents } from '../../../molecu
 import { ArrowDownloadIcon } from '../../../../icons';
 
 const templateVariants = cva(
-  'h-34 rounded-md bg-alabaster-200 p-4 pb-0 relative overflow-hidden flex flex-col items-center transition-[background-color] duration-300',
+  'h-34 rounded-md bg-alabaster-200 p-4 pb-0 relative overflow-hidden flex flex-col items-center transition-[background-color] duration-(--duration-slow)',
   {
     variants: {
       color: {
@@ -78,16 +78,23 @@ export const TemplateCard = (props: TemplateCardProps) => {
   const [isOpenedMenu, setIsOpenedMenu] = useState(false);
 
   return (
-    <li className={cn('group min-w-50', wrapperClassName)} onClick={onClick}>
+    <li className={cn('group min-w-50', wrapperClassName)}>
       <Link
         href={template.href}
         className="mb-1.5 block text-inherit"
-        onClick={onClick ? (e: MouseEvent) => e.preventDefault() : undefined}
+        onClick={
+          onClick
+            ? (e: { preventDefault: () => void }) => {
+                e.preventDefault();
+                onClick(e as unknown as Parameters<NonNullable<typeof onClick>>[0]);
+              }
+            : undefined
+        }
       >
         <div className={cn('mb-2', templateVariants({ color, tone }), docContainerClassName)}>
           <div
             className={cn(
-              'absolute top-2 left-2 z-1 flex w-full items-center justify-between gap-1 opacity-0 transition-opacity duration-300 group-hover:opacity-100',
+              'absolute top-2 left-2 z-1 flex w-full items-center justify-between gap-1 opacity-0 transition-opacity duration-(--duration-slow) group-hover:opacity-100',
               isOpenedMenu && 'opacity-100'
             )}
           >
@@ -103,13 +110,13 @@ export const TemplateCard = (props: TemplateCardProps) => {
           <div className="relative w-full">
             <div
               className={cn(
-                'bg-white-1000 rounded-t-xs-2 absolute right-4 left-4 h-1 opacity-40 transition-transform duration-300 group-hover:translate-y-6',
+                'bg-white-1000 rounded-t-xs-2 absolute right-4 left-4 h-1 opacity-40 transition-transform duration-(--duration-slow) group-hover:translate-y-6',
                 isOpenedMenu && 'translate-y-6'
               )}
             />
             <div
               className={cn(
-                'bg-white-1000 rounded-t-xs-2 absolute right-2 left-2 h-1 opacity-70 transition-transform duration-300 group-hover:translate-y-7',
+                'bg-white-1000 rounded-t-xs-2 absolute right-2 left-2 h-1 opacity-70 transition-transform duration-(--duration-slow) group-hover:translate-y-7',
                 isOpenedMenu && 'translate-y-7'
               )}
             />
@@ -120,7 +127,7 @@ export const TemplateCard = (props: TemplateCardProps) => {
               width={168}
               height={232}
               className={cn(
-                'rounded-xs-2 absolute z-0 h-auto w-full bg-white transition-transform duration-300 group-hover:translate-y-8',
+                'rounded-xs-2 absolute z-0 h-auto w-full bg-surface-default transition-transform duration-(--duration-slow) group-hover:translate-y-8',
                 isOpenedMenu && 'translate-y-8'
               )}
             />

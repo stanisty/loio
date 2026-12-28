@@ -31,7 +31,7 @@ export const HeroIllustration = ({ desktopSrc, tabletSrc, mobileSrc, className }
   return (
     <picture
       className={cn(
-        'relative block h-full w-full rounded-md border border-b-0 border-[rgba(0,0,0,0.04)] shadow-[0px_7.467px_26.133px_0px_rgba(0,0,0,0.04)]',
+        'relative block h-full w-full rounded-md border border-b-0 border-black-50 shadow-[0px_7.467px_26.133px_0px_rgba(0,0,0,0.04)]',
         className
       )}
     >

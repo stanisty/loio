@@ -4,7 +4,7 @@ import { Button } from '@/components/atoms';
 import { Hero } from './hero';
 
 const meta: Meta<typeof Hero> = {
-  title: 'Components/Organisms/Dynamic Sections/Hero',
+  title: 'Patterns/Dynamic Sections/Hero',
   component: Hero,
   tags: ['autodocs'],
   argTypes: {

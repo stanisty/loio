@@ -7,13 +7,13 @@ export const lightTheme = create({
   base: 'light',
   brandTitle: 'Loio Design System',
   brandUrl: './?path=/story/getting-started-introduction--introduction',
-  brandImage: './loio-mark.svg',
+  brandImage: './loio-wordmark.svg',
   brandTarget: '_self',
 
   colorPrimary: '#0A0A0A',
   colorSecondary: '#D8EF75',
 
-  appBg: '#FAFAFA',
+  appBg: '#FFFFFF',
   appContentBg: '#FFFFFF',
   appPreviewBg: '#FFFFFF',
   appBorderColor: '#EBEBEB',
@@ -41,7 +41,7 @@ export const darkTheme = create({
   base: 'dark',
   brandTitle: 'Loio Design System',
   brandUrl: './?path=/story/getting-started-introduction--introduction',
-  brandImage: './loio-mark.svg',
+  brandImage: './loio-wordmark.svg',
   brandTarget: '_self',
 
   colorPrimary: '#D8EF75',

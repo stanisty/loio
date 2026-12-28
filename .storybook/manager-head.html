@@ -166,6 +166,16 @@
     display: none !important;
   }
 
+  .sidebar-subheading-action svg {
+    display: none !important;
+  }
+
+  .sidebar-subheading-action .loio-collapse-icon {
+    display: block;
+    width: 14px;
+    height: 14px;
+  }
+
   .sidebar-item svg {
     color: #7a7a7a !important;
   }
@@ -431,6 +441,28 @@
       }).observe(document.documentElement, { childList: true, subtree: true });
     };
 
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
+  })();
+</script>
+<script>
+  (function () {
+    var apply = function () {
+      document.querySelectorAll('.sidebar-subheading-action').forEach(function (btn) {
+        if (btn.querySelector('.loio-collapse-icon')) return;
+        var img = document.createElement('img');
+        img.className = 'loio-collapse-icon';
+        img.src = './chevrons-up-down.svg';
+        img.alt = '';
+        img.width = 14;
+        img.height = 14;
+        btn.appendChild(img);
+      });
+    };
+    var start = function () {
+      apply();
+      new MutationObserver(apply).observe(document.documentElement, { childList: true, subtree: true });
+    };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
     else start();
   })();

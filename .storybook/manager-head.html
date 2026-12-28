@@ -209,12 +209,12 @@
   }
 
   #loio-tool-hint {
+    --loio-hint-ease: cubic-bezier(0.23, 1, 0.32, 1);
     position: fixed;
     z-index: 10000;
-    display: none;
     max-width: 220px;
     padding: 4px 8px;
-    border: 1px solid #f2f2f2;
+    border: 1px solid #ebebeb;
     border-radius: 6px;
     background: #ffffff;
     color: #222222;
@@ -226,10 +226,28 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     pointer-events: none;
     white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.97);
+    transform-origin: top center;
+    transition:
+      opacity 100ms var(--loio-hint-ease),
+      transform 100ms var(--loio-hint-ease),
+      visibility 0s linear 100ms;
   }
 
   #loio-tool-hint[data-open='true'] {
-    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+    transition:
+      opacity 125ms var(--loio-hint-ease),
+      transform 125ms var(--loio-hint-ease),
+      visibility 0s linear 0s;
+  }
+
+  #loio-tool-hint[data-instant='true'] {
+    transition-duration: 0s;
   }
 
   html[data-theme='dark'] #loio-tool-hint {
@@ -237,6 +255,16 @@
     background: #141416;
     color: #f4f4f5;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #loio-tool-hint,
+    #loio-tool-hint[data-open='true'] {
+      transform: none;
+      transition:
+        opacity 125ms var(--loio-hint-ease),
+        visibility 0s linear 0s;
+    }
   }
 </style>
 <script>
@@ -267,6 +295,9 @@
     var hint = null;
     var active = null;
     var timer = 0;
+    var hideTimer = 0;
+    var open = false;
+    var warm = false;
 
     var ensureHint = function () {
       if (hint) return hint;
@@ -304,44 +335,82 @@
 
     var hide = function () {
       window.clearTimeout(timer);
+      window.clearTimeout(hideTimer);
       active = null;
-      if (hint) hint.setAttribute('data-open', 'false');
+      open = false;
+      warm = false;
+      if (!hint) return;
+      hint.setAttribute('data-instant', 'false');
+      hint.setAttribute('data-open', 'false');
     };
 
-    var place = function (el) {
+    var scheduleHide = function () {
+      window.clearTimeout(timer);
+      window.clearTimeout(hideTimer);
+      hideTimer = window.setTimeout(hide, 80);
+    };
+
+    var place = function (el, instant) {
       var box = ensureHint();
       var rect = el.getBoundingClientRect();
       box.textContent = labelFor(el);
-      box.setAttribute('data-open', 'true');
+      box.setAttribute('data-instant', instant ? 'true' : 'false');
+      if (!instant) {
+        box.setAttribute('data-open', 'false');
+      }
+      box.style.transformOrigin = 'top center';
       var hintRect = box.getBoundingClientRect();
       var left = rect.left + rect.width / 2 - hintRect.width / 2;
       left = Math.max(8, Math.min(left, window.innerWidth - hintRect.width - 8));
       var top = rect.bottom + 6;
-      if (top + hintRect.height > window.innerHeight - 8) top = rect.top - hintRect.height - 6;
+      var origin = 'top center';
+      if (top + hintRect.height > window.innerHeight - 8) {
+        top = rect.top - hintRect.height - 6;
+        origin = 'bottom center';
+      }
       box.style.left = left + 'px';
       box.style.top = top + 'px';
+      box.style.transformOrigin = origin;
+      if (instant) {
+        box.setAttribute('data-open', 'true');
+      } else {
+        requestAnimationFrame(function () {
+          if (active === el) box.setAttribute('data-open', 'true');
+        });
+      }
+      open = true;
+      warm = true;
     };
 
-    var show = function (el) {
+    var show = function (el, immediate) {
       if (!labelFor(el)) return;
       active = el;
       window.clearTimeout(timer);
+      window.clearTimeout(hideTimer);
+      var instant = immediate || open || warm;
+      if (instant) {
+        place(el, true);
+        return;
+      }
       timer = window.setTimeout(function () {
-        if (active === el) place(el);
-      }, 120);
+        if (active === el) place(el, false);
+      }, 400);
     };
 
     document.addEventListener('pointerover', function (event) {
       var el = event.target.closest && event.target.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
-      if (el) show(el);
+      if (el) show(el, false);
     });
     document.addEventListener('pointerout', function (event) {
       var el = event.target.closest && event.target.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
-      if (el && (!event.relatedTarget || !el.contains(event.relatedTarget))) hide();
+      if (!el || (event.relatedTarget && el.contains(event.relatedTarget))) return;
+      var next = event.relatedTarget && event.relatedTarget.closest && event.relatedTarget.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
+      if (next) return;
+      scheduleHide();
     });
     document.addEventListener('focusin', function (event) {
       var el = event.target.closest && event.target.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
-      if (el) show(el);
+      if (el) show(el, true);
     });
     document.addEventListener('focusout', hide);
     document.addEventListener('pointerdown', hide);

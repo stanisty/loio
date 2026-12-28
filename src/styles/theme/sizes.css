@@ -1,0 +1,72 @@
+:root {
+  --sidebar: 15rem;
+  --vvh: 100svh;
+  --kb-safe-area: 0px;
+}
+
+@layer utilities {
+  .left-sidebar {
+    left: var(--sidebar);
+  }
+  .h-screen-dvh {
+    height: 100svh;
+  }
+  .max-h-screen-dvh {
+    max-height: 100svh;
+  }
+  @supports (height: 100dvh) {
+    .h-screen-dvh {
+      height: 100dvh;
+    }
+    .max-h-screen-dvh {
+      max-height: 100dvh;
+    }
+  }
+
+  .p-safe {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 8px);
+  }
+
+  .dialog-focus-lift:focus-within {
+    transform: translateY(-8dvh);
+  }
+
+  .scroll-pad-kb {
+    scroll-padding-bottom: 28dvh;
+  }
+}
+
+@layer utilities {
+  .max-w-118\.75 {
+    max-width: 118.75rem;
+  }
+  .left-sidebar {
+    left: var(--sidebar);
+  }
+  .h-screen-dvh {
+    height: 100svh;
+  }
+  .max-h-screen-dvh {
+    max-height: 100svh;
+  }
+  @supports (height: 100dvh) {
+    .h-screen-dvh {
+      height: 100dvh;
+    }
+    .max-h-screen-dvh {
+      max-height: 100dvh;
+    }
+  }
+
+  .p-safe {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 8px);
+  }
+
+  .dialog-focus-lift:focus-within {
+    transform: translateY(-8dvh);
+  }
+
+  .scroll-pad-kb {
+    scroll-padding-bottom: 28dvh;
+  }
+}

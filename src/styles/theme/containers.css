@@ -1,0 +1,49 @@
+@layer utilities {
+  .container-3xs {
+    width: 64rem;
+  }
+
+  .container-2xs {
+    width: 72rem;
+  }
+
+  .container-xs {
+    width: 80rem;
+  }
+
+  .container-sm {
+    width: 96rem;
+  }
+
+  .container-md {
+    width: 112rem;
+  }
+
+  .container-lg {
+    width: 128rem;
+  }
+
+  .container-2xl {
+    width: 168rem;
+  }
+
+  .container-3xl {
+    width: 192rem;
+  }
+
+  .container-4xs {
+    width: 224rem;
+  }
+
+  .container-5xl {
+    width: 256rem;
+  }
+
+  .container-6xl {
+    width: 288rem;
+  }
+
+  .container-7xl {
+    width: 320rem;
+  }
+}

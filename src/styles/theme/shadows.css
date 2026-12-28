@@ -1,0 +1,22 @@
+@theme inline {
+  --shadow-2xs: 0 1px 0 0 rgb(0 0 0 / 5%);
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 5%);
+
+  --shadow-sm-1: 0 1px 4px 0 rgb(0 0 0 / 10%);
+  --shadow-sm-2: 0 1px 2px -1px rgb(0 0 0 / 10%);
+
+  --shadow-md-1: 0 4px 6px -1px rgb(0 0 0 / 10%);
+  --shadow-md-2: 0 2px 4px -2px rgb(0 0 0 / 10%);
+
+  --shadow-lg-1: 0 10px 15px -3px rgb(0 0 0 / 10%);
+  --shadow-lg-2: 0 4px 6px -4px rgb(0 0 0 / 10%);
+
+  --shadow-xl-1: 0 20px 25px -5px rgb(0 0 0 / 10%);
+  --shadow-xl-2: 0 8px 10px -6px rgb(0 0 0 / 10%);
+
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 25%);
+
+  --shadow-drop-light: 0 -4px 24px -12px rgb(0 0 0 / 3%), 0 4px 16px -12px rgb(0 0 0 / 3%), 0 0 1px -2px rgb(0 0 0 / 20%), 0 0 2px 1px rgb(0 0 0 / 5%);
+
+  --shadow-focus-dark: 0 0 0 1px var(--color-dark-800), 0 0 0 3px var(--color-celtic-blue-100);
+}

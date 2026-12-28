@@ -1,0 +1,291 @@
+@theme inline {
+  --color-background: oklch(1 0 0);
+
+  /*!* Dark *!*/
+  --color-dark-800: #0a0a0a;
+  --color-dark-700: #222222;
+  --color-dark-600: #484848;
+  --color-dark-500: #525252;
+  --color-dark-400: #666666;
+  --color-dark-350: #cecece;
+  --color-dark-300: #7a7a7a;
+  --color-dark-200: #8f8f8f;
+  --color-dark-100: #999999;
+  --color-dark-0: hsl(0, 0%, 56%);
+
+  --color-midnight-600: hsl(245, 9%, 28%);
+  --color-midnight-100: hsl(244, 100%, 94%);
+
+  --color-white-200: hsl(0, 11%, 96%);
+  --color-white-100: hsl(0, 9%, 98%);
+
+  /*!* Paper *!*/
+  --color-paper-500: #e2deda;
+  --color-paper-400: #e9e4e0;
+  --color-paper-300: #ece8e4;
+  --color-paper-200: #efeceb;
+  --color-paper-100: #f4f1f0;
+
+  /*!* Grass Green *!*/
+  --color-grass-green-300: #ccea48;
+  --color-grass-green-200: #d1ec5b;
+  --color-grass-green-100: #d8ef75;
+
+  /*!* Tea *!*/
+  --color-tea-300: #edf8be;
+  --color-tea-200: #f6f9cb;
+  --color-tea-100: #f0fbdb;
+
+  /*!* Sky *!*/
+  --color-sky-300: #ccd9ff;
+  --color-sky-200: #d6e0fd;
+  --color-sky-100: #e0e8ff;
+
+  /*!* Grey *!*/
+  --color-grey-800: #d8d8d8;
+  --color-grey-700: #dddddd;
+  --color-grey-600: #ebebeb;
+  --color-grey-500: #eeeeee;
+  --color-grey-400: #f2f2f2;
+  --color-grey-300: #f5f5f5;
+  --color-grey-200: #f8f8f8;
+  --color-grey-100: #fafafa;
+
+  /*!* Alabaster *!*/
+  --color-alabaster-200: #efeceb;
+  --color-alabaster-100: #f4f1f0;
+
+  /*!* Super Orange *!*/
+  --color-supper-orange-200: #f05125;
+  --color-supper-orange-100: #ff5f32;
+
+  /*!* Orange / Yellow *!*/
+  --color-orange-600: hsl(15, 100%, 60%);
+  --color-orange-500: hsl(16, 89%, 55%);
+  --color-orange-400: hsl(15, 100%, 60%);
+  --color-orange-100: hsl(15, 100%, 90%);
+
+  --color-yellow-500: hsl(48, 100%, 75%);
+  --color-yellow-400: hsl(47, 92%, 81%);
+  --color-yellow-300: hsl(42, 100%, 86%);
+
+  /*!* Periwinkle *!*/
+  --color-periwinkle-700: hsl(240, 91%, 78%);
+  --color-periwinkle-200: #c6c2ff;
+  --color-periwinkle-100: #d8d5ff;
+
+  /*!* Lavender *!*/
+  --color-lavender-200: #ece8ff;
+  --color-lavender-100: #eeeeff;
+
+  /*!* Melon *!*/
+  --color-melon-200: #ff9f85;
+  --color-melon-100: #ffa890;
+
+  /*!* Seashell *!*/
+  --color-seashell-200: #ffe8e6;
+  --color-seashell-100: #ffefeb;
+
+  /*!* Lilac *!*/
+  --color-lilac-1000: hsla(285, 92%, 77%, 1);
+  --color-lilac-200: #e5adff;
+  --color-lilac-100: #ecc2ff;
+
+  /*!* Lilac *!*/
+  --color-magnolia-200: #f8e8ff;
+  --color-magnolia-100: #fbf0ff;
+
+  /*!* Azure *!*/
+  --color-azure-200: #e4f2ff;
+  --color-azure-100: #ebf5ff;
+
+  /*!* Blue *!*/
+  --color-blue-200: #c2e1ff;
+  --color-blue-100: #cce6ff;
+
+  --color-byzantine: #1955d8;
+  /*!* Dark Blue *!*/
+  --color-celtic-blue-100: #386bd2;
+  --color-celtic-blue-200: #237af8;
+
+  /*!* Lemon *!*/
+  --color-lemon-200: #fff4c6;
+  --color-lemon-100: #fff2d6;
+
+  /*!* Sunset *!*/
+  --color-sunset-200: #ffbf70;
+  --color-sunset-100: #ffc886;
+
+  /*!* Green *!*/
+  --color-green-600: hsl(110, 51%, 32%);
+  --color-green-100: hsl(144, 65%, 93%);
+
+  /*!* White *!*/
+  --color-white-1000: #ffffffff;
+  --color-white-850: #ffffffd9;
+  --color-white-750: #ffffffbf;
+  --color-white-600: #ffffff99;
+  --color-white-500: #ffffff80;
+  --color-white-350: #ffffff59;
+  --color-white-250: #ffffff40;
+
+  /*!* Black *!*/
+  --color-black-1000: #000000ff;
+  --color-black-850: #000000d9;
+  --color-black-800: #000000cc;
+  --color-black-750: #000000bf;
+  --color-black-600: #00000099;
+  --color-black-500: #00000080;
+  --color-black-400: #00000066;
+  --color-black-250: #00000040;
+  --color-black-160: #00000029;
+  --color-black-120: #0000001f;
+  --color-black-100: #0000001a;
+  --color-black-80: #00000014;
+  --color-black-50: #0000000d;
+  --color-black-30: #00000008;
+
+  /*!* Red *!*/
+  --color-red-600: hsl(13, 68%, 34%);
+  --color-red-100: hsl(13, 100%, 94%);
+
+  --color-border: #d8d8d8;
+  --color-ring: #d6e0fd;
+  --color-foreground: #0a0a0a;
+
+  --color-system-error-600: #a21e16;
+  --color-system-error: #bc281f;
+  --color-system-error-100: #dd938f;
+
+  --color-oxford-blue: #112238;
+  --color-sunset-seal-brown: #4d2a00;
+
+  /*!* Statuses *!*/
+  --color-signed-bg: #e1fae8;
+  --color-signed-text: #367b26;
+  --color-filled-bg: #e4e2ff;
+  --color-filled-text: #42414e;
+  --color-in-progress-bg: #f2f2f2;
+  --color-in-progress-text: #484848;
+  --color-waiting-bg: #f2f2f2;
+  --color-waiting-text: #484848;
+  --color-waiting-for-you-bg: #ffe682;
+  --color-waiting-for-you-text: #4e4215;
+  --color-expired-bg: #ffe6df;
+  --color-expired-text: #90341b;
+  --color-revoked-bg: #ffe6df;
+  --color-revoked-text: #90341b;
+  --color-declined-bg: #ffe6df;
+  --color-declined-text: #90341b;
+  --color-self-signed-text: #666666;
+  --color-self-signed-border: #eeeeee;
+
+  /*!* Roles *!*/
+  /*!* @see apps/loio-ui/components/pspdfkit-editor/constants.ts *!*/
+  --color-roles-lilac-magnolia-1: #fbf0ffff;
+  --color-roles-lilac-magnolia-2: #f8e8ffff;
+  --color-roles-lilac-lilac-1: #ecc2ffff;
+  --color-roles-lilac-lilac-2: #e5adffff;
+  --color-roles-lilac-indigo: #38104aff;
+  --color-roles-lilac-indigo-faded: #514258ff;
+  --color-roles-plum-fairy-1: #fff0f8ff;
+  --color-roles-plum-fairy-2: #fdecf4ff;
+  --color-roles-plum-plum-1: #f6c2e8ff;
+  --color-roles-plum-plum-2: #f6c2e8ff;
+  --color-roles-plum-tyrian-purple: #430b30ff;
+  --color-roles-plum-tyrian-purple-faded: #6b5363ff;
+  --color-roles-coral-misty-rose-1: #ffeff2ff;
+  --color-roles-coral-misty-rose-2: #ffe8ebff;
+  --color-roles-coral-coral-1: #ffb6c0ff;
+  --color-roles-coral-coral-2: #f8adb8ff;
+  --color-roles-coral-rosewood: #4a0e0eff;
+  --color-roles-coral-rosewood-faded: #6a4948ff;
+  --color-roles-melon-seashell-1: #ffefebff;
+  --color-roles-melon-seashell-2: #ffe8e6ff;
+  --color-roles-melon-melon-1: #ffa890ff;
+  --color-roles-melon-melon-2: #ff9f85ff;
+  --color-roles-melon-black-bean: #472318ff;
+  --color-roles-melon-black-bean-faded: #6d534cff;
+  --color-roles-sunset-lemon-1: #fff2d6ff;
+  --color-roles-sunset-lemon-2: #fff4c6ff;
+  --color-roles-sunset-lemon-3: #ffebc1ff;
+  --color-roles-sunset-sunset-1: #ffc886ff;
+  --color-roles-sunset-sunset-2: #ffbf70ff;
+  --color-roles-sunset-seal-brown: #4d2a00ff;
+  --color-roles-sunset-seal-brown-faded: #5f5146ff;
+  --color-roles-dune-alabaster-1: #f6f2ecff;
+  --color-roles-dune-alabaster-2: #f1ece2ff;
+  --color-roles-dune-dune-1: #ddc8b4ff;
+  --color-roles-dune-dune-2: #e2c8b0ff;
+  --color-roles-dune-taupe: #382f24ff;
+  --color-roles-dune-taupe-faded: #5b544aff;
+  --color-roles-emerald-celadon-1: #e5f8edff;
+  --color-roles-emerald-celadon-2: #e1f4e6ff;
+  --color-roles-emerald-emerald-1: #aae5aeff;
+  --color-roles-emerald-emerald-2: #a8d7acff;
+  --color-roles-emerald-british-green: #1b2f24ff;
+  --color-roles-emerald-british-green-faded: #56605bff;
+  --color-roles-ice-cyan-1: #e6f7f8ff;
+  --color-roles-ice-cyan-2: #dbf3f8ff;
+  --color-roles-ice-ice-1: #aadde6ff;
+  --color-roles-ice-ice-2: #a2d8e4ff;
+  --color-roles-ice-midnight: #142c32ff;
+  --color-roles-ice-midnight-faded: #4d585bff;
+  --color-roles-blue-azure-1: #ebf5ffff;
+  --color-roles-blue-azure-2: #e4f2ffff;
+  --color-roles-blue-blue-1: #cce6ffff;
+  --color-roles-blue-blue-2: #c2e1ffff;
+  --color-roles-blue-oxford-blue: #112238ff;
+  --color-roles-blue-oxford-blue-faded: #525a66ff;
+  --color-roles-periwinkle-lavender-1: #eeeeffff;
+  --color-roles-periwinkle-lavender-2: #ece8ffff;
+  --color-roles-periwinkle-periwinkle-1: #d8d5ffff;
+  --color-roles-periwinkle-periwinkle-2: #c6c2ffff;
+  --color-roles-periwinkle-english-violet: #392348ff;
+  --color-roles-periwinkle-english-violet-faded: #605468ff;
+  --color-roles-mauve-pale-purple-1: #f4edffff;
+  --color-roles-mauve-pale-purple-2: #efe6fdff;
+  --color-roles-mauve-mauve-1: #e0c5ffff;
+  --color-roles-mauve-mauve-2: #dab8ffff;
+  --color-roles-mauve-dark-purple: #341832ff;
+  --color-roles-mauve-dark-purple-faded: #605468ff;
+  --color-roles-yellow-butter-1: #fdf9d0;
+  --color-roles-yellow-butter-2: #f5efb2;
+  --color-roles-clay-cream-1: #fff0e7;
+  --color-roles-clay-cream-2: #ffe9dc;
+  --color-roles-flamingo-peony-1: #fff0f3;
+  --color-roles-flamingo-peony-2: #ffe4e9;
+  --color-roles-chartreuse-mint-1: #edfff6;
+  --color-roles-chartreuse-mint-2: #dfffef;
+  --color-roles-yellow-yellow-1: #f7ec88;
+  --color-roles-yellow-yellow-2: #f2e060;
+  --color-roles-yellow-molasses: #3d3300;
+  --color-roles-clay-clay-1: #f5ccba;
+  --color-roles-clay-clay-2: #edbb9e;
+  --color-roles-flamingo-flamingo-1: #f5a8b8;
+  --color-roles-flamingo-flamingo-2: #ed90a4;
+  --color-roles-chartreuse-chartreuse-1: #b8f5d8;
+  --color-roles-chartreuse-chartreuse-2: #9deecb;
+  --color-roles-chartreuse-forest: #0a3d26;
+  --color-roles-dune-alabaster-1: #f6f2ec;
+  --color-roles-dune-alabaster-2: #f1ece2;
+
+  /*!* Emerald *!*/
+  --color-emerald-200: #a8d7ac;
+
+  /*!* Rose *!*/
+  --color-rose-100: #ffedfb;
+  --color-rose-200: #ffe4f9;
+
+  /*!* Cream *!*/
+  --color-cream-100: #fff0e7;
+  --color-cream-200: #ffe9dc;
+
+  /*!* Blush *!*/
+  --color-blush-100: #ffeafe;
+  --color-blush-200: #ffdcfd;
+
+  /*!* Mint *!*/
+  --color-mint-100: #edfff6;
+  --color-mint-200: #dfffef;
+}

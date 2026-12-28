@@ -1,0 +1,42 @@
+@keyframes text-gradient {
+  0% {
+    background-position: 200% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@utility text-gradient-blue-pink {
+  background: linear-gradient(to right, #d684f0, #4e86ff, #d684f0, #4e86ff, #d684f0);
+  background-size: 200% auto;
+  background-clip: text;
+  color: transparent;
+  animation: text-gradient 3s linear infinite;
+}
+
+@utility text-gradient-blue-pink-purple {
+  background: linear-gradient(to right, #4e86ff, #d684f0, #b485f4, #4e86ff, #b485f4, #d684f0, #4e86ff);
+  background-size: 200% auto;
+  background-clip: text;
+  color: transparent;
+  animation: text-gradient 3s linear infinite;
+}
+
+@keyframes image-scroll {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-42%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  .animate-image-scroll {
+    animation: image-scroll 6s ease-in-out 1s;
+  }
+}

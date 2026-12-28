@@ -1,0 +1,282 @@
+@theme inline {
+  --font-weight-thin: 240;
+  --font-weight-extralight: 280;
+  --font-weight-light: 320;
+  --font-weight-normal: 360;
+  --font-weight-regular: 420;
+  --font-weight-medium: 480;
+  --font-weight-semibold: 540;
+  --font-weight-bold: 600;
+  --font-weight-extrabold: 640;
+  --font-weight-black: 780;
+
+  --text-2xs: 0.5rem;
+  --leading-2xs: 0.5rem;
+
+  --text-1\.5xs: 0.625rem;
+  --leading-1\.5xs: 0.75rem;
+
+  --text-xs: 0.75rem;
+  --leading-xs: 1rem;
+
+  --text-sm: 0.875rem;
+  --leading-sm: 1.25rem;
+
+  --leading-base: 1.5rem;
+
+  --text-xl: 1.25rem;
+  --leading-xl: 1.75rem;
+
+  --text-2xl: 1.5rem;
+  --leading-2xl: 2rem;
+
+  --text-3xl: 1.875rem;
+  --leading-3xl: 2.25rem;
+
+  --text-4xl: 2.25rem;
+  --leading-4xl: 2.5rem;
+
+  --leading-4\.5xl: 2.75rem;
+
+  --text-5xl: 3rem;
+  --leading-5xl: 3rem;
+
+  --text-6xl: 3.75rem;
+  --leading-6xl: 3.75rem;
+
+  --text-7xl: 4.5rem;
+  --leading-7xl: 4.5rem;
+
+  --leading-7\.25xl: 4.75rem;
+
+  --text-8xl: 6rem;
+  --leading-8xl: 6rem;
+
+  --text-9xl: 8rem;
+  --leading-9xl: 8rem;
+
+  --font-main: 'Geist', 'Geist_Fallback';
+}
+
+.text-1\.5xs {
+  @apply text-1_5xs;
+}
+
+@utility font-thin {
+  font-weight: var(--font-weight-thin);
+  font-variation-settings: 'wght' var(--font-weight-thin);
+  --ls-weight-mod: 0;
+}
+@utility font-extralight {
+  font-weight: var(--font-weight-extralight);
+  font-variation-settings: 'wght' var(--font-weight-extralight);
+  --ls-weight-mod: 0;
+}
+@utility font-light {
+  font-weight: var(--font-weight-light);
+  font-variation-settings: 'wght' var(--font-weight-light);
+  --ls-weight-mod: 0;
+}
+@utility font-normal {
+  font-weight: var(--font-weight-normal);
+  font-variation-settings: 'wght' var(--font-weight-normal);
+  --ls-weight-mod: var(--ls-normal-mod, 0);
+}
+@utility font-regular {
+  font-weight: var(--font-weight-regular);
+  font-variation-settings: 'wght' var(--font-weight-regular);
+  --ls-weight-mod: var(--ls-regular-mod, 0);
+}
+@utility font-medium {
+  font-weight: var(--font-weight-medium);
+  font-variation-settings: 'wght' var(--font-weight-medium);
+  --ls-weight-mod: var(--ls-medium-mod, 0);
+}
+@utility font-semibold {
+  font-weight: var(--font-weight-semibold);
+  font-variation-settings: 'wght' var(--font-weight-semibold);
+  --ls-weight-mod: var(--ls-semibold-mod, 0);
+}
+@utility font-bold {
+  font-weight: var(--font-weight-bold);
+  font-variation-settings: 'wght' var(--font-weight-bold);
+  --ls-weight-mod: var(--ls-bold-mod, 0);
+}
+@utility font-extrabold {
+  font-weight: var(--font-weight-extrabold);
+  font-variation-settings: 'wght' var(--font-weight-extrabold);
+  --ls-weight-mod: var(--ls-extrabold-mod, 0);
+}
+@utility font-black {
+  font-weight: var(--font-weight-black);
+  font-variation-settings: 'wght' var(--font-weight-black);
+  --ls-weight-mod: var(--ls-black-mod, 0);
+}
+
+/* 2xs */
+@utility text-2xs {
+  font-size: var(--text-2xs);
+  line-height: var(--leading-2xs);
+
+  --ls-base: -0.005rem;
+  --ls-normal-mod: 0.005rem; /* 0 */
+  --ls-regular-mod: 0rem; /* -0.005 */
+  --ls-medium-mod: 0rem; /* -0.005 */
+  --ls-semibold-mod: -0.0025rem; /* -0.0075 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+@utility text-1_5xs {
+  font-size: var(--text-1\.5xs);
+  line-height: var(--leading-1\.5xs);
+
+  --ls-base: -0.00625rem;
+  --ls-normal-mod: 0.00625rem; /* 0 */
+  --ls-regular-mod: 0rem; /* -0.00625 */
+  --ls-medium-mod: 0rem; /* -0.00625 */
+  --ls-semibold-mod: -0.003125rem; /* -0.009375 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* xs */
+@utility text-xs {
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+
+  --ls-base: -0.0075rem;
+  --ls-normal-mod: 0.0075rem; /* 0 */
+  --ls-regular-mod: 0rem; /* -0.0075 */
+  --ls-medium-mod: 0rem; /* -0.0075 */
+  --ls-semibold-mod: -0.00375rem; /* -0.01125 */
+  --ls-bold-mod: -0.0075rem; /* -0.015 */
+  --ls-extrabold-mod: -0.0075rem; /* -0.015 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* sm */
+@utility text-sm {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+
+  --ls-base: -0.004375rem;
+  --ls-normal-mod: 0.004375rem; /* 0 */
+  --ls-regular-mod: 0rem; /* -0.004375 */
+  --ls-medium-mod: 0rem; /* -0.004375 */
+  --ls-semibold-mod: -0.004375rem; /* -0.00875 */
+  --ls-bold-mod: -0.00875rem; /* -0.013125 */
+  --ls-extrabold-mod: -0.00875rem; /* -0.013125 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* base */
+@utility text-base {
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+
+  --ls-base: -0.005rem;
+  --ls-normal-mod: 0.005rem; /* 0 */
+  --ls-regular-mod: 0rem; /* -0.005 */
+  --ls-medium-mod: -0.01rem; /* -0.015 */
+  --ls-semibold-mod: -0.01rem; /* -0.015 */
+  --ls-bold-mod: -0.01rem; /* -0.015 */
+  --ls-extrabold-mod: -0.01rem; /* -0.015 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* xl */
+@utility text-xl {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+
+  --ls-base: -0.01875rem;
+  --ls-normal-mod: 0rem; /* -0.01875 */
+  --ls-regular-mod: 0rem; /* -0.01875 */
+  --ls-medium-mod: -0.00625rem; /* -0.025 */
+  --ls-semibold-mod: 0rem; /* -0.01875 */
+  --ls-bold-mod: -0.00625rem; /* -0.025 */
+  --ls-extrabold-mod: -0.00625rem; /* -0.025 */
+  --ls-black-mod: 0rem; /* -0.01875 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* 2xl */
+@utility text-2xl {
+  font-size: var(--text-2xl);
+  line-height: var(--leading-2xl);
+
+  --ls-base: -0.0225rem;
+  --ls-normal-mod: 0.0075rem; /* -0.015 */
+  --ls-regular-mod: 0rem; /* -0.0225 */
+  --ls-medium-mod: -0.0075rem; /* -0.03 */
+  --ls-semibold-mod: -0.015rem; /* -0.0375 */
+  --ls-bold-mod: -0.015rem; /* -0.0375 */
+  --ls-extrabold-mod: -0.015rem; /* -0.0375 */
+  --ls-black-mod: -0.0075rem; /* -0.03 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* 3xl */
+@utility text-3xl {
+  font-size: var(--text-3xl);
+  line-height: var(--leading-3xl);
+
+  --ls-base: -0.028125rem; /* 'regular' */
+  --ls-normal-mod: 0.009375rem; /* -0.01875 */
+  --ls-regular-mod: 0rem; /* -0.028125 */
+  --ls-medium-mod: -0.009375rem; /* -0.0375 */
+  --ls-semibold-mod: -0.01875rem; /* -0.046875 */
+  --ls-bold-mod: -0.01875rem; /* -0.046875 */
+  --ls-extrabold-mod: -0.01875rem; /* -0.046875 */
+  --ls-black-mod: -0.009375rem; /* -0.0375 */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* 4xl */
+@utility text-4-xl {
+  font-size: var(--text-4xl);
+  line-height: var(--leading-4\.5xl);
+
+  --ls-base: -0.03515625rem; /* -0.5625px */
+  --ls-normal-mod: 0.01171875rem; /* 0.1875px */
+  --ls-regular-mod: 0rem; /* 0px */
+  --ls-medium-mod: -0.01171875rem; /* -0.1875px */
+  --ls-semibold-mod: -0.0234375rem; /* -0.375px */
+  --ls-bold-mod: -0.0234375rem; /* -0.375px */
+  --ls-extrabold-mod: -0.0234375rem; /* -0.375px */
+  --ls-black-mod: -0.01171875rem; /* -0.1875px */
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}
+
+/* 5xl */
+@utility text-5-xl {
+  font-size: var(--text-5xl);
+  line-height: var(--leading-6xl);
+
+  letter-spacing: -1.2px;
+}
+
+/* 6xl */
+@utility text-6-xl {
+  font-size: var(--text-6xl);
+  line-height: var(--leading-7\.25xl);
+
+  --ls-base: -0.054931640625rem;
+  --ls-normal-mod: 0.018310546875rem;
+  --ls-regular-mod: 0rem;
+  --ls-medium-mod: -0.018310546875rem;
+  --ls-semibold-mod: -0.03662109375rem;
+  --ls-bold-mod: -0.03662109375rem;
+  --ls-extrabold-mod: -0.03662109375rem;
+  --ls-black-mod: -0.018310546875rem;
+
+  letter-spacing: calc(var(--ls-base, 0) + var(--ls-weight-mod, 0));
+}

@@ -207,4 +207,155 @@
     border-color: #2a2a2e !important;
     color: #f4f4f5 !important;
   }
+
+  #loio-tool-hint {
+    position: fixed;
+    z-index: 10000;
+    display: none;
+    max-width: 220px;
+    padding: 4px 8px;
+    border: 1px solid #f2f2f2;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #222222;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: -0.005em;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  #loio-tool-hint[data-open='true'] {
+    display: block;
+  }
+
+  html[data-theme='dark'] #loio-tool-hint {
+    border-color: #2a2a2e;
+    background: #141416;
+    color: #f4f4f5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
 </style>
+<script>
+  (function () {
+    var NAMES = {
+      'Remount component': 'Remount',
+      'Zoom in': 'Zoom in',
+      'Zoom out': 'Zoom out',
+      'Reset zoom': 'Reset zoom',
+      'Apply a grid to the preview': 'Grid',
+      'Change the background of the preview': 'Background',
+      'Enable measure': 'Measure',
+      'Disable measure': 'Measure',
+      'Apply outlines to the preview': 'Outlines',
+      'Change the size of the preview': 'Viewport',
+      'Vision simulator': 'Vision',
+      'Storybook color theme': 'Theme',
+      'Go full screen': 'Full screen',
+      'Go full screen [alt F]': 'Full screen',
+      'Exit full screen': 'Exit full screen',
+      'Exit full screen [alt F]': 'Exit full screen',
+      'Open canvas in new tab': 'Open in new tab',
+      'Copy canvas link': 'Copy link',
+      Shortcuts: 'Shortcuts',
+      Settings: 'Settings',
+    };
+
+    var hint = null;
+    var active = null;
+    var timer = 0;
+
+    var ensureHint = function () {
+      if (hint) return hint;
+      hint = document.createElement('div');
+      hint.id = 'loio-tool-hint';
+      hint.setAttribute('role', 'tooltip');
+      document.body.appendChild(hint);
+      return hint;
+    };
+
+    var labelFor = function (el) {
+      var raw = el.getAttribute('data-hint') || el.getAttribute('title') || el.getAttribute('aria-label') || '';
+      raw = raw.trim();
+      if (!raw) return '';
+      return NAMES[raw] || raw.replace(/\s*\[[^\]]+\]\s*$/, '');
+    };
+
+    var prepare = function (root) {
+      var scope = root && root.querySelectorAll ? root : document;
+      var nodes = scope.querySelectorAll('.sb-bar button, .sb-bar a, .sidebar-header button, button[title="Shortcuts"], button[aria-label="Shortcuts"]');
+      nodes.forEach(function (el) {
+        var title = el.getAttribute('title');
+        var aria = el.getAttribute('aria-label');
+        var name = labelFor(el);
+        if (!name) return;
+        if (title) {
+          el.setAttribute('data-hint', title);
+          el.removeAttribute('title');
+        } else if (!el.getAttribute('data-hint') && aria) {
+          el.setAttribute('data-hint', aria);
+        }
+        if (!aria) el.setAttribute('aria-label', name);
+      });
+    };
+
+    var hide = function () {
+      window.clearTimeout(timer);
+      active = null;
+      if (hint) hint.setAttribute('data-open', 'false');
+    };
+
+    var place = function (el) {
+      var box = ensureHint();
+      var rect = el.getBoundingClientRect();
+      box.textContent = labelFor(el);
+      box.setAttribute('data-open', 'true');
+      var hintRect = box.getBoundingClientRect();
+      var left = rect.left + rect.width / 2 - hintRect.width / 2;
+      left = Math.max(8, Math.min(left, window.innerWidth - hintRect.width - 8));
+      var top = rect.bottom + 6;
+      if (top + hintRect.height > window.innerHeight - 8) top = rect.top - hintRect.height - 6;
+      box.style.left = left + 'px';
+      box.style.top = top + 'px';
+    };
+
+    var show = function (el) {
+      if (!labelFor(el)) return;
+      active = el;
+      window.clearTimeout(timer);
+      timer = window.setTimeout(function () {
+        if (active === el) place(el);
+      }, 120);
+    };
+
+    document.addEventListener('pointerover', function (event) {
+      var el = event.target.closest && event.target.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
+      if (el) show(el);
+    });
+    document.addEventListener('pointerout', function (event) {
+      var el = event.target.closest && event.target.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
+      if (el && (!event.relatedTarget || !el.contains(event.relatedTarget))) hide();
+    });
+    document.addEventListener('focusin', function (event) {
+      var el = event.target.closest && event.target.closest('.sb-bar button, .sb-bar a, .sidebar-header button');
+      if (el) show(el);
+    });
+    document.addEventListener('focusout', hide);
+    document.addEventListener('pointerdown', hide);
+    window.addEventListener('scroll', hide, true);
+    window.addEventListener('resize', hide);
+
+    var start = function () {
+      prepare(document);
+      new MutationObserver(function () {
+        prepare(document);
+      }).observe(document.documentElement, { childList: true, subtree: true });
+    };
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
+  })();
+</script>

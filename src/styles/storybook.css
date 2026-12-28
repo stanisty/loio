@@ -105,12 +105,15 @@ body.dark.tailwind {
 }
 
 .loio-copy-button {
+  flex: 0 0 auto;
+  width: max-content;
   border: 1px solid var(--loio-portal-border);
   background: var(--loio-portal-button);
   color: var(--loio-portal-fg);
   border-radius: 8px;
   padding: 8px 12px;
   font-size: 13px;
+  white-space: nowrap;
   cursor: pointer;
 }
 
